@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T07:13:12.289577+00:00",
+  "generated_at": "2026-12-07T23:41:39.084856+00:00",
   "method": "explainable_source_comparison_no_ai",
   "disclaimer": "事件合併及標題相似度是規則式推論；有官方來源也不等於已獨立查核，請參考原始連結。",
   "topics": [
@@ -135,6 +135,58 @@
       "origin_priority": "media_index"
     },
     {
+      "id": "trend-46a6c34ec7da86",
+      "aliases": [],
+      "title": "國際股市利空尚未出盡，台股週二震盪，留意盤中反彈訊號",
+      "primary_topic": "global_finance",
+      "related_topics": [],
+      "importance_score": 6,
+      "importance_factors": {
+        "topical": 2,
+        "impact": 1,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T15:28:55+00:00",
+      "updated_at": "2026-12-07T15:28:55+00:00",
+      "article_urls": [
+        "https://tw.stock.yahoo.com/news/%E5%9C%8B%E9%9A%9B%E8%82%A1%E5%B8%82%E5%88%A9%E7%A9%BA%E5%B0%9A%E6%9C%AA%E5%87%BA%E7%9B%A1-%E5%8F%B0%E8%82%A1%E9%80%B1%E4%BA%8C%E9%9C%87%E7%9B%AA-%E7%95%99%E6%84%8F%E7%9B%A4%E4%B8%AD%E5%8F%8D%E5%BD%88%E8%A8%8A%E8%99%9F-232855890.html"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "國際股市利空尚未出盡，台股週二震盪，留意盤中反彈訊號",
+          "url": "https://tw.stock.yahoo.com/news/%E5%9C%8B%E9%9A%9B%E8%82%A1%E5%B8%82%E5%88%A9%E7%A9%BA%E5%B0%9A%E6%9C%AA%E5%87%BA%E7%9B%A1-%E5%8F%B0%E8%82%A1%E9%80%B1%E4%BA%8C%E9%9C%87%E7%9B%AA-%E7%95%99%E6%84%8F%E7%9B%A4%E4%B8%AD%E5%8F%8D%E5%BD%88%E8%A8%8A%E8%99%9F-232855890.html",
+          "source": "Yahoo奇摩新聞",
+          "published_at": "2026-12-07T15:28:55+00:00",
+          "source_type": "media",
+          "content_access": "headline_only",
+          "source_group": "yahoo-finance",
+          "source_domain": "tw.stock.yahoo.com"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "國際股市利空尚未出盡，台股週二震盪，留意盤中反彈訊號",
+          "article_urls": [
+            "https://tw.stock.yahoo.com/news/%E5%9C%8B%E9%9A%9B%E8%82%A1%E5%B8%82%E5%88%A9%E7%A9%BA%E5%B0%9A%E6%9C%AA%E5%87%BA%E7%9B%A1-%E5%8F%B0%E8%82%A1%E9%80%B1%E4%BA%8C%E9%9C%87%E7%9B%AA-%E7%95%99%E6%84%8F%E7%9B%A4%E4%B8%AD%E5%8F%8D%E5%BD%88%E8%A8%8A%E8%99%9F-232855890.html"
+          ],
+          "source_groups": [
+            "yahoo-finance"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "後續公布的官方指標與政策決議",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
       "id": "trend-cefbca1abd49dc",
       "aliases": [],
       "title": "2027全球經濟三大變數 國泰林啟超點名AI增速放緩、央行升息近尾聲",
@@ -183,6 +235,686 @@
       "independently_verified": false,
       "facts": [],
       "watchpoint": "後續公布的官方指標與政策決議",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-7623cad03a46a2",
+      "aliases": [],
+      "title": "數發部舉辦2026年全國資訊主管聯席會 推動智慧政府深化AI治理與資安韌性",
+      "primary_topic": "technology_ai",
+      "related_topics": [],
+      "importance_score": 5,
+      "importance_factors": {
+        "topical": 2,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-06T19:33:52+00:00",
+      "updated_at": "2026-12-06T19:33:52+00:00",
+      "article_urls": [
+        "https://moda.gov.tw/press/press-releases/21750"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "數發部舉辦2026年全國資訊主管聯席會 推動智慧政府深化AI治理與資安韌性",
+          "url": "https://moda.gov.tw/press/press-releases/21750",
+          "source": "數位發展部",
+          "published_at": "2026-12-06T19:33:52+00:00",
+          "source_type": "official",
+          "content_access": "licensed_full_text",
+          "source_group": "moda",
+          "source_domain": "moda.gov.tw"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "數發部舉辦2026年全國資訊主管聯席會 推動智慧政府深化AI治理與資安韌性",
+          "article_urls": [
+            "https://moda.gov.tw/press/press-releases/21750"
+          ],
+          "source_groups": [
+            "moda"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "primary_source_available",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "後續產品實際應用、技術能力及官方更新",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "primary_source"
+    },
+    {
+      "id": "trend-bf7ba1e03c66c4",
+      "aliases": [],
+      "title": "美股收盤》全收黑！輝達重挫5.72％ 台積電ADR跌4.91％",
+      "primary_topic": "semiconductors",
+      "related_topics": [],
+      "importance_score": 5,
+      "importance_factors": {
+        "topical": 2,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T22:41:59+00:00",
+      "updated_at": "2026-12-07T22:41:59+00:00",
+      "article_urls": [
+        "https://ec.ltn.com.tw/article/breakingnews/5665991"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "美股收盤》全收黑！輝達重挫5.72％ 台積電ADR跌4.91％",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5665991",
+          "source": "自由時報",
+          "published_at": "2026-12-07T22:41:59+00:00",
+          "source_type": "media",
+          "content_access": "excerpt",
+          "source_group": "ltn-business",
+          "source_domain": "ec.ltn.com.tw"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "美股收盤》全收黑！輝達重挫5.72％ 台積電ADR跌4.91％",
+          "article_urls": [
+            "https://ec.ltn.com.tw/article/breakingnews/5665991"
+          ],
+          "source_groups": [
+            "ltn-business"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "供應鏈合作、製程與產能進度及需求變化",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-0871197ed93c9b",
+      "aliases": [],
+      "title": "財經青紅燈》美國真的很缺晶圓",
+      "primary_topic": "semiconductors",
+      "related_topics": [],
+      "importance_score": 5,
+      "importance_factors": {
+        "topical": 2,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T21:30:00+00:00",
+      "updated_at": "2026-12-07T21:30:00+00:00",
+      "article_urls": [
+        "https://ec.ltn.com.tw/article/paper/1781440"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "財經青紅燈》美國真的很缺晶圓",
+          "url": "https://ec.ltn.com.tw/article/paper/1781440",
+          "source": "自由時報",
+          "published_at": "2026-12-07T21:30:00+00:00",
+          "source_type": "media",
+          "content_access": "excerpt",
+          "source_group": "ltn-business",
+          "source_domain": "ec.ltn.com.tw"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "財經青紅燈》美國真的很缺晶圓",
+          "article_urls": [
+            "https://ec.ltn.com.tw/article/paper/1781440"
+          ],
+          "source_groups": [
+            "ltn-business"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "供應鏈合作、製程與產能進度及需求變化",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-8b02c3ea9a35f2",
+      "aliases": [],
+      "title": "美看緊晶片 AI對中領先優勢將擴大",
+      "primary_topic": "semiconductors",
+      "related_topics": [],
+      "importance_score": 5,
+      "importance_factors": {
+        "topical": 2,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T21:30:00+00:00",
+      "updated_at": "2026-12-07T21:30:00+00:00",
+      "article_urls": [
+        "https://ec.ltn.com.tw/article/paper/1781427"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "美看緊晶片 AI對中領先優勢將擴大",
+          "url": "https://ec.ltn.com.tw/article/paper/1781427",
+          "source": "自由時報",
+          "published_at": "2026-12-07T21:30:00+00:00",
+          "source_type": "media",
+          "content_access": "excerpt",
+          "source_group": "ltn-business",
+          "source_domain": "ec.ltn.com.tw"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "美看緊晶片 AI對中領先優勢將擴大",
+          "article_urls": [
+            "https://ec.ltn.com.tw/article/paper/1781427"
+          ],
+          "source_groups": [
+            "ltn-business"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "供應鏈合作、製程與產能進度及需求變化",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-91a0f77c600e2e",
+      "aliases": [],
+      "title": "中英對照讀新聞》Nvidia’s Huang Accused of ‘Willful Blindness’ by US Lawmakers 美國國會議員指控輝達執行長黃仁勳「蓄意視而不見」",
+      "primary_topic": "politics_policy",
+      "related_topics": [],
+      "importance_score": 5,
+      "importance_factors": {
+        "topical": 2,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T21:30:00+00:00",
+      "updated_at": "2026-12-07T21:30:00+00:00",
+      "article_urls": [
+        "https://news.ltn.com.tw/news/world/paper/1781462"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "中英對照讀新聞》Nvidia’s Huang Accused of ‘Willful Blindness’ by US Lawmakers 美國國會議員指控輝達執行長黃仁勳「蓄意視而不見」",
+          "url": "https://news.ltn.com.tw/news/world/paper/1781462",
+          "source": "自由時報",
+          "published_at": "2026-12-07T21:30:00+00:00",
+          "source_type": "media",
+          "content_access": "excerpt",
+          "source_group": "ltn-world",
+          "source_domain": "news.ltn.com.tw"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "中英對照讀新聞》Nvidia’s Huang Accused of ‘Willful Blindness’ by US Lawmakers 美國國會議員指控輝達執行長黃仁勳「蓄意視而不見」",
+          "article_urls": [
+            "https://news.ltn.com.tw/news/world/paper/1781462"
+          ],
+          "source_groups": [
+            "ltn-world"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "正式政策文本、施行日期及後續配套",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-eecf6b8f9508b3",
+      "aliases": [],
+      "title": "中國「跨國鎮壓」升級 美日英加13國譴責",
+      "primary_topic": "politics_policy",
+      "related_topics": [],
+      "importance_score": 5,
+      "importance_factors": {
+        "topical": 1,
+        "impact": 1,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T21:30:00+00:00",
+      "updated_at": "2026-12-07T21:30:00+00:00",
+      "article_urls": [
+        "https://news.ltn.com.tw/news/world/paper/1781407"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "中國「跨國鎮壓」升級 美日英加13國譴責",
+          "url": "https://news.ltn.com.tw/news/world/paper/1781407",
+          "source": "自由時報",
+          "published_at": "2026-12-07T21:30:00+00:00",
+          "source_type": "media",
+          "content_access": "excerpt",
+          "source_group": "ltn-world",
+          "source_domain": "news.ltn.com.tw"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "中國「跨國鎮壓」升級 美日英加13國譴責",
+          "article_urls": [
+            "https://news.ltn.com.tw/news/world/paper/1781407"
+          ],
+          "source_groups": [
+            "ltn-world"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "正式政策文本、施行日期及後續配套",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-bddf1795ecf559",
+      "aliases": [],
+      "title": "川普稱美國政府若停擺　恐被迫從亞洲等地撤走美軍",
+      "primary_topic": "politics_policy",
+      "related_topics": [],
+      "importance_score": 5,
+      "importance_factors": {
+        "topical": 2,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T21:21:03+00:00",
+      "updated_at": "2026-12-07T21:21:03+00:00",
+      "article_urls": [
+        "https://news.ltn.com.tw/news/world/breakingnews/5665989"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "川普稱美國政府若停擺　恐被迫從亞洲等地撤走美軍",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5665989",
+          "source": "自由時報",
+          "published_at": "2026-12-07T21:21:03+00:00",
+          "source_type": "media",
+          "content_access": "excerpt",
+          "source_group": "ltn-world",
+          "source_domain": "news.ltn.com.tw"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "川普稱美國政府若停擺　恐被迫從亞洲等地撤走美軍",
+          "article_urls": [
+            "https://news.ltn.com.tw/news/world/breakingnews/5665989"
+          ],
+          "source_groups": [
+            "ltn-world"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "正式政策文本、施行日期及後續配套",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-5591a23397d9a3",
+      "aliases": [],
+      "title": "美國柴油價格8月以來首次跌破每加侖5.50美元，通膨壓力舒緩",
+      "primary_topic": "global_finance",
+      "related_topics": [],
+      "importance_score": 5,
+      "importance_factors": {
+        "topical": 1,
+        "impact": 1,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T15:33:09+00:00",
+      "updated_at": "2026-12-07T15:33:09+00:00",
+      "article_urls": [
+        "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E6%9F%B4%E6%B2%B9%E5%83%B9%E6%A0%BC8%E6%9C%88%E4%BB%A5%E4%BE%86%E9%A6%96%E6%AC%A1%E8%B7%8C%E7%A0%B4%E6%AF%8F%E5%8A%A0%E4%BE%965-50%E7%BE%8E%E5%85%83-%E9%80%9A%E8%86%A8%E5%A3%93%E5%8A%9B%E8%88%92%E7%B7%A9-233309061.html"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "美國柴油價格8月以來首次跌破每加侖5.50美元，通膨壓力舒緩",
+          "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E6%9F%B4%E6%B2%B9%E5%83%B9%E6%A0%BC8%E6%9C%88%E4%BB%A5%E4%BE%86%E9%A6%96%E6%AC%A1%E8%B7%8C%E7%A0%B4%E6%AF%8F%E5%8A%A0%E4%BE%965-50%E7%BE%8E%E5%85%83-%E9%80%9A%E8%86%A8%E5%A3%93%E5%8A%9B%E8%88%92%E7%B7%A9-233309061.html",
+          "source": "Yahoo奇摩新聞",
+          "published_at": "2026-12-07T15:33:09+00:00",
+          "source_type": "media",
+          "content_access": "headline_only",
+          "source_group": "yahoo-finance",
+          "source_domain": "tw.stock.yahoo.com"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "美國柴油價格8月以來首次跌破每加侖5.50美元，通膨壓力舒緩",
+          "article_urls": [
+            "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E6%9F%B4%E6%B2%B9%E5%83%B9%E6%A0%BC8%E6%9C%88%E4%BB%A5%E4%BE%86%E9%A6%96%E6%AC%A1%E8%B7%8C%E7%A0%B4%E6%AF%8F%E5%8A%A0%E4%BE%965-50%E7%BE%8E%E5%85%83-%E9%80%9A%E8%86%A8%E5%A3%93%E5%8A%9B%E8%88%92%E7%B7%A9-233309061.html"
+          ],
+          "source_groups": [
+            "yahoo-finance"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "後續公布的官方指標與政策決議",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-13cb7120386099",
+      "aliases": [],
+      "title": "道瓊歐洲600收低0.25%，靜待Fed利率決策，輝達延後提交季報，類股承壓",
+      "primary_topic": "global_finance",
+      "related_topics": [],
+      "importance_score": 5,
+      "importance_factors": {
+        "topical": 2,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T15:32:55+00:00",
+      "updated_at": "2026-12-07T15:32:55+00:00",
+      "article_urls": [
+        "https://tw.stock.yahoo.com/news/%E9%81%93%E7%93%8A%E6%AD%90%E6%B4%B2600%E6%94%B6%E4%BD%8E0-25-%E9%9D%9C%E5%BE%85fed%E5%88%A9%E7%8E%87%E6%B1%BA%E7%AD%96-%E8%BC%9D%E9%81%94%E5%BB%B6%E5%BE%8C%E6%8F%90%E4%BA%A4%E5%AD%A3%E5%A0%B1-%E9%A1%9E%E8%82%A1%E6%89%BF%E5%A3%93-233255003.html"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "道瓊歐洲600收低0.25%，靜待Fed利率決策，輝達延後提交季報，類股承壓",
+          "url": "https://tw.stock.yahoo.com/news/%E9%81%93%E7%93%8A%E6%AD%90%E6%B4%B2600%E6%94%B6%E4%BD%8E0-25-%E9%9D%9C%E5%BE%85fed%E5%88%A9%E7%8E%87%E6%B1%BA%E7%AD%96-%E8%BC%9D%E9%81%94%E5%BB%B6%E5%BE%8C%E6%8F%90%E4%BA%A4%E5%AD%A3%E5%A0%B1-%E9%A1%9E%E8%82%A1%E6%89%BF%E5%A3%93-233255003.html",
+          "source": "Yahoo奇摩新聞",
+          "published_at": "2026-12-07T15:32:55+00:00",
+          "source_type": "media",
+          "content_access": "headline_only",
+          "source_group": "yahoo-finance",
+          "source_domain": "tw.stock.yahoo.com"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "道瓊歐洲600收低0.25%，靜待Fed利率決策，輝達延後提交季報，類股承壓",
+          "article_urls": [
+            "https://tw.stock.yahoo.com/news/%E9%81%93%E7%93%8A%E6%AD%90%E6%B4%B2600%E6%94%B6%E4%BD%8E0-25-%E9%9D%9C%E5%BE%85fed%E5%88%A9%E7%8E%87%E6%B1%BA%E7%AD%96-%E8%BC%9D%E9%81%94%E5%BB%B6%E5%BE%8C%E6%8F%90%E4%BA%A4%E5%AD%A3%E5%A0%B1-%E9%A1%9E%E8%82%A1%E6%89%BF%E5%A3%93-233255003.html"
+          ],
+          "source_groups": [
+            "yahoo-finance"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "後續公布的官方指標與政策決議",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-c67d8636f21c29",
+      "aliases": [],
+      "title": "ECB執委提名人布恩強調，政策工具不能取代政府財政紀律",
+      "primary_topic": "politics_policy",
+      "related_topics": [
+        "global_finance"
+      ],
+      "importance_score": 5,
+      "importance_factors": {
+        "topical": 1,
+        "impact": 1,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T15:26:17+00:00",
+      "updated_at": "2026-12-07T15:26:17+00:00",
+      "article_urls": [
+        "https://tw.stock.yahoo.com/news/ecb%E5%9F%B7%E5%A7%94%E6%8F%90%E5%90%8D%E4%BA%BA%E5%B8%83%E6%81%A9%E5%BC%B7%E8%AA%BF-%E6%94%BF%E7%AD%96%E5%B7%A5%E5%85%B7%E4%B8%8D%E8%83%BD%E5%8F%96%E4%BB%A3%E6%94%BF%E5%BA%9C%E8%B2%A1%E6%94%BF%E7%B4%80%E5%BE%8B-232617772.html"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "ECB執委提名人布恩強調，政策工具不能取代政府財政紀律",
+          "url": "https://tw.stock.yahoo.com/news/ecb%E5%9F%B7%E5%A7%94%E6%8F%90%E5%90%8D%E4%BA%BA%E5%B8%83%E6%81%A9%E5%BC%B7%E8%AA%BF-%E6%94%BF%E7%AD%96%E5%B7%A5%E5%85%B7%E4%B8%8D%E8%83%BD%E5%8F%96%E4%BB%A3%E6%94%BF%E5%BA%9C%E8%B2%A1%E6%94%BF%E7%B4%80%E5%BE%8B-232617772.html",
+          "source": "Yahoo奇摩新聞",
+          "published_at": "2026-12-07T15:26:17+00:00",
+          "source_type": "media",
+          "content_access": "headline_only",
+          "source_group": "yahoo-finance",
+          "source_domain": "tw.stock.yahoo.com"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "ECB執委提名人布恩強調，政策工具不能取代政府財政紀律",
+          "article_urls": [
+            "https://tw.stock.yahoo.com/news/ecb%E5%9F%B7%E5%A7%94%E6%8F%90%E5%90%8D%E4%BA%BA%E5%B8%83%E6%81%A9%E5%BC%B7%E8%AA%BF-%E6%94%BF%E7%AD%96%E5%B7%A5%E5%85%B7%E4%B8%8D%E8%83%BD%E5%8F%96%E4%BB%A3%E6%94%BF%E5%BA%9C%E8%B2%A1%E6%94%BF%E7%B4%80%E5%BE%8B-232617772.html"
+          ],
+          "source_groups": [
+            "yahoo-finance"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "正式政策文本、施行日期及後續配套",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-f3add80af30587",
+      "aliases": [],
+      "title": "英國央行總裁貝利力推金融資產代幣化，2028年中前建立永久監管機制",
+      "primary_topic": "global_finance",
+      "related_topics": [],
+      "importance_score": 5,
+      "importance_factors": {
+        "topical": 2,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T15:22:13+00:00",
+      "updated_at": "2026-12-07T15:22:13+00:00",
+      "article_urls": [
+        "https://tw.stock.yahoo.com/news/%E8%8B%B1%E5%9C%8B%E5%A4%AE%E8%A1%8C%E7%B8%BD%E8%A3%81%E8%B2%9D%E5%88%A9%E5%8A%9B%E6%8E%A8%E9%87%91%E8%9E%8D%E8%B3%87%E7%94%A2%E4%BB%A3%E5%B9%A3%E5%8C%96-2028%E5%B9%B4%E4%B8%AD%E5%89%8D%E5%BB%BA%E7%AB%8B%E6%B0%B8%E4%B9%85%E7%9B%A3%E7%AE%A1%E6%A9%9F%E5%88%B6-232213405.html"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "英國央行總裁貝利力推金融資產代幣化，2028年中前建立永久監管機制",
+          "url": "https://tw.stock.yahoo.com/news/%E8%8B%B1%E5%9C%8B%E5%A4%AE%E8%A1%8C%E7%B8%BD%E8%A3%81%E8%B2%9D%E5%88%A9%E5%8A%9B%E6%8E%A8%E9%87%91%E8%9E%8D%E8%B3%87%E7%94%A2%E4%BB%A3%E5%B9%A3%E5%8C%96-2028%E5%B9%B4%E4%B8%AD%E5%89%8D%E5%BB%BA%E7%AB%8B%E6%B0%B8%E4%B9%85%E7%9B%A3%E7%AE%A1%E6%A9%9F%E5%88%B6-232213405.html",
+          "source": "Yahoo奇摩新聞",
+          "published_at": "2026-12-07T15:22:13+00:00",
+          "source_type": "media",
+          "content_access": "headline_only",
+          "source_group": "yahoo-finance",
+          "source_domain": "tw.stock.yahoo.com"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "英國央行總裁貝利力推金融資產代幣化，2028年中前建立永久監管機制",
+          "article_urls": [
+            "https://tw.stock.yahoo.com/news/%E8%8B%B1%E5%9C%8B%E5%A4%AE%E8%A1%8C%E7%B8%BD%E8%A3%81%E8%B2%9D%E5%88%A9%E5%8A%9B%E6%8E%A8%E9%87%91%E8%9E%8D%E8%B3%87%E7%94%A2%E4%BB%A3%E5%B9%A3%E5%8C%96-2028%E5%B9%B4%E4%B8%AD%E5%89%8D%E5%BB%BA%E7%AB%8B%E6%B0%B8%E4%B9%85%E7%9B%A3%E7%AE%A1%E6%A9%9F%E5%88%B6-232213405.html"
+          ],
+          "source_groups": [
+            "yahoo-finance"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "後續公布的官方指標與政策決議",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-cb4a1ddf19569b",
+      "aliases": [],
+      "title": "輝達晶片風波延燒，美國會議員揚言收回盧特尼克出口管制權",
+      "primary_topic": "semiconductors",
+      "related_topics": [
+        "politics_policy"
+      ],
+      "importance_score": 5,
+      "importance_factors": {
+        "topical": 2,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T15:20:27+00:00",
+      "updated_at": "2026-12-07T15:20:27+00:00",
+      "article_urls": [
+        "https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E6%99%B6%E7%89%87%E9%A2%A8%E6%B3%A2%E5%BB%B6%E7%87%92-%E7%BE%8E%E5%9C%8B%E6%9C%83%E8%AD%B0%E5%93%A1%E6%8F%9A%E8%A8%80%E6%94%B6%E5%9B%9E%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%AC%8A-232027022.html"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "輝達晶片風波延燒，美國會議員揚言收回盧特尼克出口管制權",
+          "url": "https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E6%99%B6%E7%89%87%E9%A2%A8%E6%B3%A2%E5%BB%B6%E7%87%92-%E7%BE%8E%E5%9C%8B%E6%9C%83%E8%AD%B0%E5%93%A1%E6%8F%9A%E8%A8%80%E6%94%B6%E5%9B%9E%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%AC%8A-232027022.html",
+          "source": "Yahoo奇摩新聞",
+          "published_at": "2026-12-07T15:20:27+00:00",
+          "source_type": "media",
+          "content_access": "headline_only",
+          "source_group": "yahoo-finance",
+          "source_domain": "tw.stock.yahoo.com"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "輝達晶片風波延燒，美國會議員揚言收回盧特尼克出口管制權",
+          "article_urls": [
+            "https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E6%99%B6%E7%89%87%E9%A2%A8%E6%B3%A2%E5%BB%B6%E7%87%92-%E7%BE%8E%E5%9C%8B%E6%9C%83%E8%AD%B0%E5%93%A1%E6%8F%9A%E8%A8%80%E6%94%B6%E5%9B%9E%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%AC%8A-232027022.html"
+          ],
+          "source_groups": [
+            "yahoo-finance"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "供應鏈合作、製程與產能進度及需求變化",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-3f459e65b001cd",
+      "aliases": [],
+      "title": "美國防部長：強化第一島鏈拒止防禦 劍指中國擴張",
+      "primary_topic": "politics_policy",
+      "related_topics": [],
+      "importance_score": 5,
+      "importance_factors": {
+        "topical": 2,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T14:35:21+00:00",
+      "updated_at": "2026-12-07T14:35:21+00:00",
+      "article_urls": [
+        "https://news.ltn.com.tw/news/world/breakingnews/5665927"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "美國防部長：強化第一島鏈拒止防禦 劍指中國擴張",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5665927",
+          "source": "自由時報",
+          "published_at": "2026-12-07T14:35:21+00:00",
+          "source_type": "media",
+          "content_access": "excerpt",
+          "source_group": "ltn-world",
+          "source_domain": "news.ltn.com.tw"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "美國防部長：強化第一島鏈拒止防禦 劍指中國擴張",
+          "article_urls": [
+            "https://news.ltn.com.tw/news/world/breakingnews/5665927"
+          ],
+          "source_groups": [
+            "ltn-world"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "正式政策文本、施行日期及後續配套",
       "interpretation_label": "觀察方向，非已證實結論或投資建議",
       "origin_priority": "media_index"
     },
@@ -553,682 +1285,6 @@
       "origin_priority": "media_index"
     },
     {
-      "id": "trend-2cbfa67d40821c",
-      "aliases": [],
-      "title": "索羅斯第3季增持AI概念股 英特爾、台積電、Alphabet入列",
-      "primary_topic": "semiconductors",
-      "related_topics": [],
-      "importance_score": 5,
-      "importance_factors": {
-        "topical": 2,
-        "impact": 0,
-        "recency": 2,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-12-06T14:22:43+00:00",
-      "updated_at": "2026-12-06T14:22:43+00:00",
-      "article_urls": [
-        "https://ec.ltn.com.tw/article/breakingnews/5664972"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "索羅斯第3季增持AI概念股 英特爾、台積電、Alphabet入列",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5664972",
-          "source": "自由時報",
-          "published_at": "2026-12-06T14:22:43+00:00",
-          "source_type": "media",
-          "content_access": "excerpt",
-          "source_group": "ltn-business",
-          "source_domain": "ec.ltn.com.tw"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "索羅斯第3季增持AI概念股 英特爾、台積電、Alphabet入列",
-          "article_urls": [
-            "https://ec.ltn.com.tw/article/breakingnews/5664972"
-          ],
-          "source_groups": [
-            "ltn-business"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "media_reports_only",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "供應鏈合作、製程與產能進度及需求變化",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "media_index"
-    },
-    {
-      "id": "trend-1b32591b79f212",
-      "aliases": [],
-      "title": "沒有輝達、台積電！外媒欽點最適合送金孫的7檔股票",
-      "primary_topic": "semiconductors",
-      "related_topics": [],
-      "importance_score": 5,
-      "importance_factors": {
-        "topical": 2,
-        "impact": 0,
-        "recency": 2,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-12-06T12:45:38+00:00",
-      "updated_at": "2026-12-06T12:45:38+00:00",
-      "article_urls": [
-        "https://ec.ltn.com.tw/article/breakingnews/5664932"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "沒有輝達、台積電！外媒欽點最適合送金孫的7檔股票",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5664932",
-          "source": "自由時報",
-          "published_at": "2026-12-06T12:45:38+00:00",
-          "source_type": "media",
-          "content_access": "excerpt",
-          "source_group": "ltn-business",
-          "source_domain": "ec.ltn.com.tw"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "沒有輝達、台積電！外媒欽點最適合送金孫的7檔股票",
-          "article_urls": [
-            "https://ec.ltn.com.tw/article/breakingnews/5664932"
-          ],
-          "source_groups": [
-            "ltn-business"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "media_reports_only",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "供應鏈合作、製程與產能進度及需求變化",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "media_index"
-    },
-    {
-      "id": "trend-00ef9e9b5f5ff0",
-      "aliases": [],
-      "title": "自由觀點》跟黃樂上過幾次床？美國會議員脫線演出",
-      "primary_topic": "politics_policy",
-      "related_topics": [],
-      "importance_score": 5,
-      "importance_factors": {
-        "topical": 2,
-        "impact": 0,
-        "recency": 2,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-12-06T12:00:00+00:00",
-      "updated_at": "2026-12-06T12:00:00+00:00",
-      "article_urls": [
-        "https://news.ltn.com.tw/news/world/breakingnews/5664880"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "自由觀點》跟黃樂上過幾次床？美國會議員脫線演出",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5664880",
-          "source": "自由時報",
-          "published_at": "2026-12-06T12:00:00+00:00",
-          "source_type": "media",
-          "content_access": "excerpt",
-          "source_group": "ltn-world",
-          "source_domain": "news.ltn.com.tw"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "自由觀點》跟黃樂上過幾次床？美國會議員脫線演出",
-          "article_urls": [
-            "https://news.ltn.com.tw/news/world/breakingnews/5664880"
-          ],
-          "source_groups": [
-            "ltn-world"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "media_reports_only",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "正式政策文本、施行日期及後續配套",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "media_index"
-    },
-    {
-      "id": "trend-1df28957bc4b04",
-      "aliases": [],
-      "title": "諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現",
-      "primary_topic": "technology_ai",
-      "related_topics": [],
-      "importance_score": 5,
-      "importance_factors": {
-        "topical": 1,
-        "impact": 1,
-        "recency": 2,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-12-06T11:49:00+00:00",
-      "updated_at": "2026-12-06T11:49:00+00:00",
-      "article_urls": [
-        "https://tw.news.yahoo.com/%E8%AB%BE%E8%B2%9D%E7%88%BE%E9%86%AB%E5%AD%B8%E7%8D%8E%E5%BE%97%E4%B8%BB%E8%AB%87ai-%E8%83%BD%E7%82%BA%E7%A7%91%E5%AD%B8%E9%96%8B%E5%95%9F%E6%96%B0%E8%B5%B7%E9%BB%9E-%E8%A7%A3%E9%8E%96%E9%87%8D%E5%A4%A7%E7%99%BC%E7%8F%BE-194900413.html"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現",
-          "url": "https://tw.news.yahoo.com/%E8%AB%BE%E8%B2%9D%E7%88%BE%E9%86%AB%E5%AD%B8%E7%8D%8E%E5%BE%97%E4%B8%BB%E8%AB%87ai-%E8%83%BD%E7%82%BA%E7%A7%91%E5%AD%B8%E9%96%8B%E5%95%9F%E6%96%B0%E8%B5%B7%E9%BB%9E-%E8%A7%A3%E9%8E%96%E9%87%8D%E5%A4%A7%E7%99%BC%E7%8F%BE-194900413.html",
-          "source": "Yahoo奇摩新聞",
-          "published_at": "2026-12-06T11:49:00+00:00",
-          "source_type": "media",
-          "content_access": "headline_only",
-          "source_group": "yahoo-technology",
-          "source_domain": "tw.news.yahoo.com"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現",
-          "article_urls": [
-            "https://tw.news.yahoo.com/%E8%AB%BE%E8%B2%9D%E7%88%BE%E9%86%AB%E5%AD%B8%E7%8D%8E%E5%BE%97%E4%B8%BB%E8%AB%87ai-%E8%83%BD%E7%82%BA%E7%A7%91%E5%AD%B8%E9%96%8B%E5%95%9F%E6%96%B0%E8%B5%B7%E9%BB%9E-%E8%A7%A3%E9%8E%96%E9%87%8D%E5%A4%A7%E7%99%BC%E7%8F%BE-194900413.html"
-          ],
-          "source_groups": [
-            "yahoo-technology"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "media_reports_only",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "後續產品實際應用、技術能力及官方更新",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "media_index"
-    },
-    {
-      "id": "trend-7ace0eb4b51773",
-      "aliases": [],
-      "title": "直言買進台積電是「明智之舉」 外媒揭不後悔必勝理由",
-      "primary_topic": "semiconductors",
-      "related_topics": [],
-      "importance_score": 5,
-      "importance_factors": {
-        "topical": 2,
-        "impact": 0,
-        "recency": 2,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-12-06T11:03:08+00:00",
-      "updated_at": "2026-12-06T11:03:08+00:00",
-      "article_urls": [
-        "https://ec.ltn.com.tw/article/breakingnews/5664548"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "直言買進台積電是「明智之舉」 外媒揭不後悔必勝理由",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5664548",
-          "source": "自由時報",
-          "published_at": "2026-12-06T11:03:08+00:00",
-          "source_type": "media",
-          "content_access": "excerpt",
-          "source_group": "ltn-business",
-          "source_domain": "ec.ltn.com.tw"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "直言買進台積電是「明智之舉」 外媒揭不後悔必勝理由",
-          "article_urls": [
-            "https://ec.ltn.com.tw/article/breakingnews/5664548"
-          ],
-          "source_groups": [
-            "ltn-business"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "media_reports_only",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "供應鏈合作、製程與產能進度及需求變化",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "media_index"
-    },
-    {
-      "id": "trend-960ce72c465045",
-      "aliases": [],
-      "title": "川普又添金色收藏！白宮影片曝台積電送「簽名晶圓」 金鏟也留下了",
-      "primary_topic": "semiconductors",
-      "related_topics": [],
-      "importance_score": 5,
-      "importance_factors": {
-        "topical": 2,
-        "impact": 0,
-        "recency": 2,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-12-06T10:04:59+00:00",
-      "updated_at": "2026-12-06T10:04:59+00:00",
-      "article_urls": [
-        "https://ec.ltn.com.tw/article/breakingnews/5664807"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "川普又添金色收藏！白宮影片曝台積電送「簽名晶圓」 金鏟也留下了",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5664807",
-          "source": "自由時報",
-          "published_at": "2026-12-06T10:04:59+00:00",
-          "source_type": "media",
-          "content_access": "excerpt",
-          "source_group": "ltn-business",
-          "source_domain": "ec.ltn.com.tw"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "川普又添金色收藏！白宮影片曝台積電送「簽名晶圓」 金鏟也留下了",
-          "article_urls": [
-            "https://ec.ltn.com.tw/article/breakingnews/5664807"
-          ],
-          "source_groups": [
-            "ltn-business"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "media_reports_only",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "供應鏈合作、製程與產能進度及需求變化",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "media_index"
-    },
-    {
-      "id": "trend-a549ae145f7575",
-      "aliases": [],
-      "title": "美國緊盯黃仁勳防AI伺服器外流  經部擴大高階晶片出口管制",
-      "primary_topic": "semiconductors",
-      "related_topics": [],
-      "importance_score": 5,
-      "importance_factors": {
-        "topical": 2,
-        "impact": 0,
-        "recency": 2,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-12-06T09:34:56+00:00",
-      "updated_at": "2026-12-06T09:34:56+00:00",
-      "article_urls": [
-        "https://ec.ltn.com.tw/article/breakingnews/5664779"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "美國緊盯黃仁勳防AI伺服器外流  經部擴大高階晶片出口管制",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5664779",
-          "source": "自由時報",
-          "published_at": "2026-12-06T09:34:56+00:00",
-          "source_type": "media",
-          "content_access": "excerpt",
-          "source_group": "ltn-business",
-          "source_domain": "ec.ltn.com.tw"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "美國緊盯黃仁勳防AI伺服器外流  經部擴大高階晶片出口管制",
-          "article_urls": [
-            "https://ec.ltn.com.tw/article/breakingnews/5664779"
-          ],
-          "source_groups": [
-            "ltn-business"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "media_reports_only",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "供應鏈合作、製程與產能進度及需求變化",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "media_index"
-    },
-    {
-      "id": "trend-39bf12e5229bc9",
-      "aliases": [],
-      "title": "輝達重查出貨震動供應鏈 法人估影響伺服器組裝、ASIC無礙",
-      "primary_topic": "business_management",
-      "related_topics": [],
-      "importance_score": 5,
-      "importance_factors": {
-        "topical": 0,
-        "impact": 2,
-        "recency": 2,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-12-06T08:43:17+00:00",
-      "updated_at": "2026-12-06T08:43:17+00:00",
-      "article_urls": [
-        "https://ec.ltn.com.tw/article/breakingnews/5664749"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "輝達重查出貨震動供應鏈 法人估影響伺服器組裝、ASIC無礙",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5664749",
-          "source": "自由時報",
-          "published_at": "2026-12-06T08:43:17+00:00",
-          "source_type": "media",
-          "content_access": "excerpt",
-          "source_group": "ltn-business",
-          "source_domain": "ec.ltn.com.tw"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "輝達重查出貨震動供應鏈 法人估影響伺服器組裝、ASIC無礙",
-          "article_urls": [
-            "https://ec.ltn.com.tw/article/breakingnews/5664749"
-          ],
-          "source_groups": [
-            "ltn-business"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "media_reports_only",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "企業後續公告、執行進度與可衡量成果",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "media_index"
-    },
-    {
-      "id": "trend-899c1232872933",
-      "aliases": [],
-      "title": "台股空頭警報拉響？　投資人佈局三標的曝",
-      "primary_topic": "global_finance",
-      "related_topics": [],
-      "importance_score": 5,
-      "importance_factors": {
-        "topical": 1,
-        "impact": 1,
-        "recency": 2,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-12-06T08:05:00+00:00",
-      "updated_at": "2026-12-06T08:05:00+00:00",
-      "article_urls": [
-        "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E7%A9%BA%E9%A0%AD%E8%AD%A6%E5%A0%B1%E6%8B%89%E9%9F%BF-%E6%8A%95%E8%B3%87%E4%BA%BA%E4%BD%88%E5%B1%80%E4%B8%89%E6%A8%99%E7%9A%84%E6%9B%9D-160500234.html"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "台股空頭警報拉響？　投資人佈局三標的曝",
-          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E7%A9%BA%E9%A0%AD%E8%AD%A6%E5%A0%B1%E6%8B%89%E9%9F%BF-%E6%8A%95%E8%B3%87%E4%BA%BA%E4%BD%88%E5%B1%80%E4%B8%89%E6%A8%99%E7%9A%84%E6%9B%9D-160500234.html",
-          "source": "Yahoo奇摩新聞",
-          "published_at": "2026-12-06T08:05:00+00:00",
-          "source_type": "media",
-          "content_access": "headline_only",
-          "source_group": "yahoo-finance",
-          "source_domain": "tw.news.yahoo.com"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "台股空頭警報拉響？　投資人佈局三標的曝",
-          "article_urls": [
-            "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E7%A9%BA%E9%A0%AD%E8%AD%A6%E5%A0%B1%E6%8B%89%E9%9F%BF-%E6%8A%95%E8%B3%87%E4%BA%BA%E4%BD%88%E5%B1%80%E4%B8%89%E6%A8%99%E7%9A%84%E6%9B%9D-160500234.html"
-          ],
-          "source_groups": [
-            "yahoo-finance"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "media_reports_only",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "後續公布的官方指標與政策決議",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "media_index"
-    },
-    {
-      "id": "trend-6397c09ba2a2e1",
-      "aliases": [],
-      "title": "台股劇烈震盪！專家揭4大投資陷阱　點名3檔高含積量ETF",
-      "primary_topic": "global_finance",
-      "related_topics": [],
-      "importance_score": 5,
-      "importance_factors": {
-        "topical": 1,
-        "impact": 1,
-        "recency": 2,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-12-06T07:04:21+00:00",
-      "updated_at": "2026-12-06T07:04:21+00:00",
-      "article_urls": [
-        "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%8A%87%E7%83%88%E9%9C%87%E7%9B%AA-%E5%B0%88%E5%AE%B6%E6%8F%AD4%E5%A4%A7%E6%8A%95%E8%B3%87%E9%99%B7%E9%98%B1-%E9%BB%9E%E5%90%8D3%E6%AA%94%E9%AB%98%E5%90%AB%E7%A9%8D%E9%87%8Fetf-150421387.html"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "台股劇烈震盪！專家揭4大投資陷阱　點名3檔高含積量ETF",
-          "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%8A%87%E7%83%88%E9%9C%87%E7%9B%AA-%E5%B0%88%E5%AE%B6%E6%8F%AD4%E5%A4%A7%E6%8A%95%E8%B3%87%E9%99%B7%E9%98%B1-%E9%BB%9E%E5%90%8D3%E6%AA%94%E9%AB%98%E5%90%AB%E7%A9%8D%E9%87%8Fetf-150421387.html",
-          "source": "Yahoo奇摩新聞",
-          "published_at": "2026-12-06T07:04:21+00:00",
-          "source_type": "media",
-          "content_access": "headline_only",
-          "source_group": "yahoo-finance",
-          "source_domain": "tw.stock.yahoo.com"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "台股劇烈震盪！專家揭4大投資陷阱　點名3檔高含積量ETF",
-          "article_urls": [
-            "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%8A%87%E7%83%88%E9%9C%87%E7%9B%AA-%E5%B0%88%E5%AE%B6%E6%8F%AD4%E5%A4%A7%E6%8A%95%E8%B3%87%E9%99%B7%E9%98%B1-%E9%BB%9E%E5%90%8D3%E6%AA%94%E9%AB%98%E5%90%AB%E7%A9%8D%E9%87%8Fetf-150421387.html"
-          ],
-          "source_groups": [
-            "yahoo-finance"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "media_reports_only",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "後續公布的官方指標與政策決議",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "media_index"
-    },
-    {
-      "id": "trend-877f523f3fe6e7",
-      "aliases": [],
-      "title": "美緊盯輝達晶片走私　經部擬擴大出口管制",
-      "primary_topic": "semiconductors",
-      "related_topics": [],
-      "importance_score": 5,
-      "importance_factors": {
-        "topical": 2,
-        "impact": 0,
-        "recency": 2,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-12-06T06:52:07+00:00",
-      "updated_at": "2026-12-06T06:52:07+00:00",
-      "article_urls": [
-        "https://tw.news.yahoo.com/%E7%BE%8E%E7%B7%8A%E7%9B%AF%E8%BC%9D%E9%81%94%E6%99%B6%E7%89%87%E8%B5%B0%E7%A7%81-%E7%B6%93%E9%83%A8%E6%93%AC%E6%93%B4%E5%A4%A7%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6-145207799.html"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "美緊盯輝達晶片走私　經部擬擴大出口管制",
-          "url": "https://tw.news.yahoo.com/%E7%BE%8E%E7%B7%8A%E7%9B%AF%E8%BC%9D%E9%81%94%E6%99%B6%E7%89%87%E8%B5%B0%E7%A7%81-%E7%B6%93%E9%83%A8%E6%93%AC%E6%93%B4%E5%A4%A7%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6-145207799.html",
-          "source": "Yahoo奇摩新聞",
-          "published_at": "2026-12-06T06:52:07+00:00",
-          "source_type": "media",
-          "content_access": "headline_only",
-          "source_group": "yahoo-finance",
-          "source_domain": "tw.news.yahoo.com"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "美緊盯輝達晶片走私　經部擬擴大出口管制",
-          "article_urls": [
-            "https://tw.news.yahoo.com/%E7%BE%8E%E7%B7%8A%E7%9B%AF%E8%BC%9D%E9%81%94%E6%99%B6%E7%89%87%E8%B5%B0%E7%A7%81-%E7%B6%93%E9%83%A8%E6%93%AC%E6%93%B4%E5%A4%A7%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6-145207799.html"
-          ],
-          "source_groups": [
-            "yahoo-finance"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "media_reports_only",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "供應鏈合作、製程與產能進度及需求變化",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "media_index"
-    },
-    {
-      "id": "trend-4d1926036324d9",
-      "aliases": [],
-      "title": "沒有台積電！外媒點名「2檔AI股」2027年前最值得大量買進 快進場搶便宜",
-      "primary_topic": "semiconductors",
-      "related_topics": [],
-      "importance_score": 5,
-      "importance_factors": {
-        "topical": 2,
-        "impact": 0,
-        "recency": 2,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-12-06T04:45:28+00:00",
-      "updated_at": "2026-12-06T04:45:28+00:00",
-      "article_urls": [
-        "https://ec.ltn.com.tw/article/breakingnews/5664547"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "沒有台積電！外媒點名「2檔AI股」2027年前最值得大量買進 快進場搶便宜",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5664547",
-          "source": "自由時報",
-          "published_at": "2026-12-06T04:45:28+00:00",
-          "source_type": "media",
-          "content_access": "excerpt",
-          "source_group": "ltn-business",
-          "source_domain": "ec.ltn.com.tw"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "沒有台積電！外媒點名「2檔AI股」2027年前最值得大量買進 快進場搶便宜",
-          "article_urls": [
-            "https://ec.ltn.com.tw/article/breakingnews/5664547"
-          ],
-          "source_groups": [
-            "ltn-business"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "media_reports_only",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "供應鏈合作、製程與產能進度及需求變化",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "media_index"
-    },
-    {
-      "id": "trend-73ebd39fa8f464",
-      "aliases": [],
-      "title": "接見世界醫師會 林佳龍：台灣有權參與國際組織",
-      "primary_topic": "politics_policy",
-      "related_topics": [],
-      "importance_score": 5,
-      "importance_factors": {
-        "topical": 1,
-        "impact": 1,
-        "recency": 2,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-12-06T04:41:03+00:00",
-      "updated_at": "2026-12-06T04:41:03+00:00",
-      "article_urls": [
-        "https://news.ltn.com.tw/news/politics/breakingnews/5664513"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "接見世界醫師會 林佳龍：台灣有權參與國際組織",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5664513",
-          "source": "自由時報",
-          "published_at": "2026-12-06T04:41:03+00:00",
-          "source_type": "media",
-          "content_access": "excerpt",
-          "source_group": "ltn-politics",
-          "source_domain": "news.ltn.com.tw"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "接見世界醫師會 林佳龍：台灣有權參與國際組織",
-          "article_urls": [
-            "https://news.ltn.com.tw/news/politics/breakingnews/5664513"
-          ],
-          "source_groups": [
-            "ltn-politics"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "media_reports_only",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "正式政策文本、施行日期及後續配套",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "media_index"
-    },
-    {
       "id": "trend-803df457c67792",
       "aliases": [],
       "title": "接見世界醫師會及中華民國醫師公會全聯會 卓揆：感謝長期支持臺灣參與WHO、WHA 深化國際醫療合作",
@@ -1541,6 +1597,682 @@
       "watchpoint": "後續產品實際應用、技術能力及官方更新",
       "interpretation_label": "觀察方向，非已證實結論或投資建議",
       "origin_priority": "primary_source"
+    },
+    {
+      "id": "trend-e4dc7c102b52e4",
+      "aliases": [],
+      "title": "LTN經濟通》昔挺台今親中 波海小國為何翻臉？",
+      "primary_topic": "global_finance",
+      "related_topics": [],
+      "importance_score": 4,
+      "importance_factors": {
+        "topical": 1,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T23:00:00+00:00",
+      "updated_at": "2026-12-07T23:00:00+00:00",
+      "article_urls": [
+        "https://ec.ltn.com.tw/article/breakingnews/5663043"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "LTN經濟通》昔挺台今親中 波海小國為何翻臉？",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5663043",
+          "source": "自由時報",
+          "published_at": "2026-12-07T23:00:00+00:00",
+          "source_type": "media",
+          "content_access": "excerpt",
+          "source_group": "ltn-business",
+          "source_domain": "ec.ltn.com.tw"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "LTN經濟通》昔挺台今親中 波海小國為何翻臉？",
+          "article_urls": [
+            "https://ec.ltn.com.tw/article/breakingnews/5663043"
+          ],
+          "source_groups": [
+            "ltn-business"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "後續公布的官方指標與政策決議",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-9eaed08dcf864f",
+      "aliases": [],
+      "title": "旗山溪地景主題步道橋木棧道毀損 橋面擺滿交通錐宛如障礙賽",
+      "primary_topic": "consumer_lifestyle",
+      "related_topics": [],
+      "importance_score": 4,
+      "importance_factors": {
+        "topical": 1,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T22:52:55+00:00",
+      "updated_at": "2026-12-07T22:52:55+00:00",
+      "article_urls": [
+        "https://news.ltn.com.tw/news/life/breakingnews/5665997"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "旗山溪地景主題步道橋木棧道毀損 橋面擺滿交通錐宛如障礙賽",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5665997",
+          "source": "自由時報",
+          "published_at": "2026-12-07T22:52:55+00:00",
+          "source_type": "media",
+          "content_access": "excerpt",
+          "source_group": "ltn-life",
+          "source_domain": "news.ltn.com.tw"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "旗山溪地景主題步道橋木棧道毀損 橋面擺滿交通錐宛如障礙賽",
+          "article_urls": [
+            "https://news.ltn.com.tw/news/life/breakingnews/5665997"
+          ],
+          "source_groups": [
+            "ltn-life"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "實際採用情況、消費者反應及後續服務變化",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-86fa5ac40000f5",
+      "aliases": [],
+      "title": "藍營2028不只輸總統！徐巧芯語出驚人：立委恐跌破20席",
+      "primary_topic": "politics_policy",
+      "related_topics": [],
+      "importance_score": 4,
+      "importance_factors": {
+        "topical": 1,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T22:49:58+00:00",
+      "updated_at": "2026-12-07T22:49:58+00:00",
+      "article_urls": [
+        "https://news.ltn.com.tw/news/politics/breakingnews/5665761"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "藍營2028不只輸總統！徐巧芯語出驚人：立委恐跌破20席",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5665761",
+          "source": "自由時報",
+          "published_at": "2026-12-07T22:49:58+00:00",
+          "source_type": "media",
+          "content_access": "excerpt",
+          "source_group": "ltn-politics",
+          "source_domain": "news.ltn.com.tw"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "藍營2028不只輸總統！徐巧芯語出驚人：立委恐跌破20席",
+          "article_urls": [
+            "https://news.ltn.com.tw/news/politics/breakingnews/5665761"
+          ],
+          "source_groups": [
+            "ltn-politics"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "正式政策文本、施行日期及後續配套",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-27b3674cbebfb1",
+      "aliases": [],
+      "title": "黃國昌倡「藍白比民調」 贏的選總統 輸的當副手╱綠委︰黃的口氣宛如恐嚇 蔣萬安造成的",
+      "primary_topic": "politics_policy",
+      "related_topics": [],
+      "importance_score": 4,
+      "importance_factors": {
+        "topical": 1,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T21:30:00+00:00",
+      "updated_at": "2026-12-07T21:30:00+00:00",
+      "article_urls": [
+        "https://news.ltn.com.tw/news/politics/paper/1781423"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "黃國昌倡「藍白比民調」 贏的選總統 輸的當副手╱綠委︰黃的口氣宛如恐嚇 蔣萬安造成的",
+          "url": "https://news.ltn.com.tw/news/politics/paper/1781423",
+          "source": "自由時報",
+          "published_at": "2026-12-07T21:30:00+00:00",
+          "source_type": "media",
+          "content_access": "excerpt",
+          "source_group": "ltn-politics",
+          "source_domain": "news.ltn.com.tw"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "黃國昌倡「藍白比民調」 贏的選總統 輸的當副手╱綠委︰黃的口氣宛如恐嚇 蔣萬安造成的",
+          "article_urls": [
+            "https://news.ltn.com.tw/news/politics/paper/1781423"
+          ],
+          "source_groups": [
+            "ltn-politics"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "正式政策文本、施行日期及後續配套",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-7ed7ab511944e6",
+      "aliases": [],
+      "title": "輝達概念股大逃殺 台股創史上第四大跌點",
+      "primary_topic": "global_finance",
+      "related_topics": [],
+      "importance_score": 4,
+      "importance_factors": {
+        "topical": 1,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T21:30:00+00:00",
+      "updated_at": "2026-12-07T21:30:00+00:00",
+      "article_urls": [
+        "https://ec.ltn.com.tw/article/paper/1781437"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "輝達概念股大逃殺 台股創史上第四大跌點",
+          "url": "https://ec.ltn.com.tw/article/paper/1781437",
+          "source": "自由時報",
+          "published_at": "2026-12-07T21:30:00+00:00",
+          "source_type": "media",
+          "content_access": "excerpt",
+          "source_group": "ltn-business",
+          "source_domain": "ec.ltn.com.tw"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "輝達概念股大逃殺 台股創史上第四大跌點",
+          "article_urls": [
+            "https://ec.ltn.com.tw/article/paper/1781437"
+          ],
+          "source_groups": [
+            "ltn-business"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "後續公布的官方指標與政策決議",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-8235db76f154ca",
+      "aliases": [],
+      "title": "南投議長選舉防賄 檢調祭500萬檢舉獎金",
+      "primary_topic": "politics_policy",
+      "related_topics": [],
+      "importance_score": 4,
+      "importance_factors": {
+        "topical": 1,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T21:30:00+00:00",
+      "updated_at": "2026-12-07T21:30:00+00:00",
+      "article_urls": [
+        "https://news.ltn.com.tw/news/politics/paper/1781492"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "南投議長選舉防賄 檢調祭500萬檢舉獎金",
+          "url": "https://news.ltn.com.tw/news/politics/paper/1781492",
+          "source": "自由時報",
+          "published_at": "2026-12-07T21:30:00+00:00",
+          "source_type": "media",
+          "content_access": "excerpt",
+          "source_group": "ltn-politics",
+          "source_domain": "news.ltn.com.tw"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "南投議長選舉防賄 檢調祭500萬檢舉獎金",
+          "article_urls": [
+            "https://news.ltn.com.tw/news/politics/paper/1781492"
+          ],
+          "source_groups": [
+            "ltn-politics"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "正式政策文本、施行日期及後續配套",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-d6312a5f06a324",
+      "aliases": [],
+      "title": "國泰世華林啟超︰2027經濟三變數 台灣動能相對強勁",
+      "primary_topic": "global_finance",
+      "related_topics": [],
+      "importance_score": 4,
+      "importance_factors": {
+        "topical": 1,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T21:30:00+00:00",
+      "updated_at": "2026-12-07T21:30:00+00:00",
+      "article_urls": [
+        "https://ec.ltn.com.tw/article/paper/1781418"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "國泰世華林啟超︰2027經濟三變數 台灣動能相對強勁",
+          "url": "https://ec.ltn.com.tw/article/paper/1781418",
+          "source": "自由時報",
+          "published_at": "2026-12-07T21:30:00+00:00",
+          "source_type": "media",
+          "content_access": "excerpt",
+          "source_group": "ltn-business",
+          "source_domain": "ec.ltn.com.tw"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "國泰世華林啟超︰2027經濟三變數 台灣動能相對強勁",
+          "article_urls": [
+            "https://ec.ltn.com.tw/article/paper/1781418"
+          ],
+          "source_groups": [
+            "ltn-business"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "後續公布的官方指標與政策決議",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-5d65b7fa9a8224",
+      "aliases": [],
+      "title": "中國移民廚師命案　紐約市長稱川普准發家屬簽證",
+      "primary_topic": "politics_policy",
+      "related_topics": [],
+      "importance_score": 4,
+      "importance_factors": {
+        "topical": 1,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T18:00:08+00:00",
+      "updated_at": "2026-12-07T18:00:08+00:00",
+      "article_urls": [
+        "https://news.ltn.com.tw/news/world/breakingnews/5665979"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "中國移民廚師命案　紐約市長稱川普准發家屬簽證",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5665979",
+          "source": "自由時報",
+          "published_at": "2026-12-07T18:00:08+00:00",
+          "source_type": "media",
+          "content_access": "excerpt",
+          "source_group": "ltn-world",
+          "source_domain": "news.ltn.com.tw"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "中國移民廚師命案　紐約市長稱川普准發家屬簽證",
+          "article_urls": [
+            "https://news.ltn.com.tw/news/world/breakingnews/5665979"
+          ],
+          "source_groups": [
+            "ltn-world"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "正式政策文本、施行日期及後續配套",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-9a3ac1b9be1927",
+      "aliases": [],
+      "title": "AI疑慮再起　歐洲股市收盤多下跌",
+      "primary_topic": "global_finance",
+      "related_topics": [],
+      "importance_score": 4,
+      "importance_factors": {
+        "topical": 1,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T17:36:03+00:00",
+      "updated_at": "2026-12-07T17:36:03+00:00",
+      "article_urls": [
+        "https://ec.ltn.com.tw/article/breakingnews/5665977"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "AI疑慮再起　歐洲股市收盤多下跌",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5665977",
+          "source": "自由時報",
+          "published_at": "2026-12-07T17:36:03+00:00",
+          "source_type": "media",
+          "content_access": "excerpt",
+          "source_group": "ltn-business",
+          "source_domain": "ec.ltn.com.tw"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "AI疑慮再起　歐洲股市收盤多下跌",
+          "article_urls": [
+            "https://ec.ltn.com.tw/article/breakingnews/5665977"
+          ],
+          "source_groups": [
+            "ltn-business"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "後續公布的官方指標與政策決議",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-8e6744b3568d71",
+      "aliases": [],
+      "title": "德國央行總裁稱ECB下週升息不足為奇，警惕能源漲勢外溢",
+      "primary_topic": "global_finance",
+      "related_topics": [],
+      "importance_score": 4,
+      "importance_factors": {
+        "topical": 1,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T15:26:07+00:00",
+      "updated_at": "2026-12-07T15:26:07+00:00",
+      "article_urls": [
+        "https://tw.stock.yahoo.com/news/%E5%BE%B7%E5%9C%8B%E5%A4%AE%E8%A1%8C%E7%B8%BD%E8%A3%81%E7%A8%B1ecb%E4%B8%8B%E9%80%B1%E5%8D%87%E6%81%AF%E4%B8%8D%E8%B6%B3%E7%82%BA%E5%A5%87-%E8%AD%A6%E6%83%95%E8%83%BD%E6%BA%90%E6%BC%B2%E5%8B%A2%E5%A4%96%E6%BA%A2-232607226.html"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "德國央行總裁稱ECB下週升息不足為奇，警惕能源漲勢外溢",
+          "url": "https://tw.stock.yahoo.com/news/%E5%BE%B7%E5%9C%8B%E5%A4%AE%E8%A1%8C%E7%B8%BD%E8%A3%81%E7%A8%B1ecb%E4%B8%8B%E9%80%B1%E5%8D%87%E6%81%AF%E4%B8%8D%E8%B6%B3%E7%82%BA%E5%A5%87-%E8%AD%A6%E6%83%95%E8%83%BD%E6%BA%90%E6%BC%B2%E5%8B%A2%E5%A4%96%E6%BA%A2-232607226.html",
+          "source": "Yahoo奇摩新聞",
+          "published_at": "2026-12-07T15:26:07+00:00",
+          "source_type": "media",
+          "content_access": "headline_only",
+          "source_group": "yahoo-finance",
+          "source_domain": "tw.stock.yahoo.com"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "德國央行總裁稱ECB下週升息不足為奇，警惕能源漲勢外溢",
+          "article_urls": [
+            "https://tw.stock.yahoo.com/news/%E5%BE%B7%E5%9C%8B%E5%A4%AE%E8%A1%8C%E7%B8%BD%E8%A3%81%E7%A8%B1ecb%E4%B8%8B%E9%80%B1%E5%8D%87%E6%81%AF%E4%B8%8D%E8%B6%B3%E7%82%BA%E5%A5%87-%E8%AD%A6%E6%83%95%E8%83%BD%E6%BA%90%E6%BC%B2%E5%8B%A2%E5%A4%96%E6%BA%A2-232607226.html"
+          ],
+          "source_groups": [
+            "yahoo-finance"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "後續公布的官方指標與政策決議",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-9e02c972df966d",
+      "aliases": [],
+      "title": "ECB下任總裁提名人德科斯支持漸進升息，稱AI有望緩解長期通膨壓力",
+      "primary_topic": "global_finance",
+      "related_topics": [],
+      "importance_score": 4,
+      "importance_factors": {
+        "topical": 1,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T15:24:33+00:00",
+      "updated_at": "2026-12-07T15:24:33+00:00",
+      "article_urls": [
+        "https://tw.stock.yahoo.com/news/ecb%E4%B8%8B%E4%BB%BB%E7%B8%BD%E8%A3%81%E6%8F%90%E5%90%8D%E4%BA%BA%E5%BE%B7%E7%A7%91%E6%96%AF%E6%94%AF%E6%8C%81%E6%BC%B8%E9%80%B2%E5%8D%87%E6%81%AF-%E7%A8%B1ai%E6%9C%89%E6%9C%9B%E7%B7%A9%E8%A7%A3%E9%95%B7%E6%9C%9F%E9%80%9A%E8%86%A8%E5%A3%93%E5%8A%9B-232433498.html"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "ECB下任總裁提名人德科斯支持漸進升息，稱AI有望緩解長期通膨壓力",
+          "url": "https://tw.stock.yahoo.com/news/ecb%E4%B8%8B%E4%BB%BB%E7%B8%BD%E8%A3%81%E6%8F%90%E5%90%8D%E4%BA%BA%E5%BE%B7%E7%A7%91%E6%96%AF%E6%94%AF%E6%8C%81%E6%BC%B8%E9%80%B2%E5%8D%87%E6%81%AF-%E7%A8%B1ai%E6%9C%89%E6%9C%9B%E7%B7%A9%E8%A7%A3%E9%95%B7%E6%9C%9F%E9%80%9A%E8%86%A8%E5%A3%93%E5%8A%9B-232433498.html",
+          "source": "Yahoo奇摩新聞",
+          "published_at": "2026-12-07T15:24:33+00:00",
+          "source_type": "media",
+          "content_access": "headline_only",
+          "source_group": "yahoo-finance",
+          "source_domain": "tw.stock.yahoo.com"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "ECB下任總裁提名人德科斯支持漸進升息，稱AI有望緩解長期通膨壓力",
+          "article_urls": [
+            "https://tw.stock.yahoo.com/news/ecb%E4%B8%8B%E4%BB%BB%E7%B8%BD%E8%A3%81%E6%8F%90%E5%90%8D%E4%BA%BA%E5%BE%B7%E7%A7%91%E6%96%AF%E6%94%AF%E6%8C%81%E6%BC%B8%E9%80%B2%E5%8D%87%E6%81%AF-%E7%A8%B1ai%E6%9C%89%E6%9C%9B%E7%B7%A9%E8%A7%A3%E9%95%B7%E6%9C%9F%E9%80%9A%E8%86%A8%E5%A3%93%E5%8A%9B-232433498.html"
+          ],
+          "source_groups": [
+            "yahoo-finance"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "後續公布的官方指標與政策決議",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-c497e402677035",
+      "aliases": [],
+      "title": "荷蘭貿易部長赴美緊急遊說，力阻華府擴大ASML對中出口限制",
+      "primary_topic": "global_finance",
+      "related_topics": [],
+      "importance_score": 4,
+      "importance_factors": {
+        "topical": 1,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T15:20:42+00:00",
+      "updated_at": "2026-12-07T15:20:42+00:00",
+      "article_urls": [
+        "https://tw.stock.yahoo.com/news/%E8%8D%B7%E8%98%AD%E8%B2%BF%E6%98%93%E9%83%A8%E9%95%B7%E8%B5%B4%E7%BE%8E%E7%B7%8A%E6%80%A5%E9%81%8A%E8%AA%AA-%E5%8A%9B%E9%98%BB%E8%8F%AF%E5%BA%9C%E6%93%B4%E5%A4%A7asml%E5%B0%8D%E4%B8%AD%E5%87%BA%E5%8F%A3%E9%99%90%E5%88%B6-232042045.html"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "荷蘭貿易部長赴美緊急遊說，力阻華府擴大ASML對中出口限制",
+          "url": "https://tw.stock.yahoo.com/news/%E8%8D%B7%E8%98%AD%E8%B2%BF%E6%98%93%E9%83%A8%E9%95%B7%E8%B5%B4%E7%BE%8E%E7%B7%8A%E6%80%A5%E9%81%8A%E8%AA%AA-%E5%8A%9B%E9%98%BB%E8%8F%AF%E5%BA%9C%E6%93%B4%E5%A4%A7asml%E5%B0%8D%E4%B8%AD%E5%87%BA%E5%8F%A3%E9%99%90%E5%88%B6-232042045.html",
+          "source": "Yahoo奇摩新聞",
+          "published_at": "2026-12-07T15:20:42+00:00",
+          "source_type": "media",
+          "content_access": "headline_only",
+          "source_group": "yahoo-finance",
+          "source_domain": "tw.stock.yahoo.com"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "荷蘭貿易部長赴美緊急遊說，力阻華府擴大ASML對中出口限制",
+          "article_urls": [
+            "https://tw.stock.yahoo.com/news/%E8%8D%B7%E8%98%AD%E8%B2%BF%E6%98%93%E9%83%A8%E9%95%B7%E8%B5%B4%E7%BE%8E%E7%B7%8A%E6%80%A5%E9%81%8A%E8%AA%AA-%E5%8A%9B%E9%98%BB%E8%8F%AF%E5%BA%9C%E6%93%B4%E5%A4%A7asml%E5%B0%8D%E4%B8%AD%E5%87%BA%E5%8F%A3%E9%99%90%E5%88%B6-232042045.html"
+          ],
+          "source_groups": [
+            "yahoo-finance"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "後續公布的官方指標與政策決議",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-5418056048a325",
+      "aliases": [],
+      "title": "健康主題館／智慧護理排班 單次省44小時",
+      "primary_topic": "consumer_lifestyle",
+      "related_topics": [],
+      "importance_score": 4,
+      "importance_factors": {
+        "topical": 1,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T14:23:18+00:00",
+      "updated_at": "2026-12-07T14:23:18+00:00",
+      "article_urls": [
+        "https://tw.news.yahoo.com/%E5%81%A5%E5%BA%B7%E4%B8%BB%E9%A1%8C%E9%A4%A8-%E6%99%BA%E6%85%A7%E8%AD%B7%E7%90%86%E6%8E%92%E7%8F%AD-%E5%96%AE%E6%AC%A1%E7%9C%8144%E5%B0%8F%E6%99%82-222318739.html"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "健康主題館／智慧護理排班 單次省44小時",
+          "url": "https://tw.news.yahoo.com/%E5%81%A5%E5%BA%B7%E4%B8%BB%E9%A1%8C%E9%A4%A8-%E6%99%BA%E6%85%A7%E8%AD%B7%E7%90%86%E6%8E%92%E7%8F%AD-%E5%96%AE%E6%AC%A1%E7%9C%8144%E5%B0%8F%E6%99%82-222318739.html",
+          "source": "Yahoo奇摩新聞",
+          "published_at": "2026-12-07T14:23:18+00:00",
+          "source_type": "media",
+          "content_access": "headline_only",
+          "source_group": "yahoo-lifestyle",
+          "source_domain": "tw.news.yahoo.com"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "健康主題館／智慧護理排班 單次省44小時",
+          "article_urls": [
+            "https://tw.news.yahoo.com/%E5%81%A5%E5%BA%B7%E4%B8%BB%E9%A1%8C%E9%A4%A8-%E6%99%BA%E6%85%A7%E8%AD%B7%E7%90%86%E6%8E%92%E7%8F%AD-%E5%96%AE%E6%AC%A1%E7%9C%8144%E5%B0%8F%E6%99%82-222318739.html"
+          ],
+          "source_groups": [
+            "yahoo-lifestyle"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "實際採用情況、消費者反應及後續服務變化",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
     },
     {
       "id": "trend-4437a4e14c1e30",
@@ -1903,6 +2635,266 @@
       "independently_verified": false,
       "facts": [],
       "watchpoint": "正式政策文本、施行日期及後續配套",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-4d7b06adb59a3f",
+      "aliases": [],
+      "title": "磨牙頭痛醒來還是累 牙醫中醫跨科解析呼吸與口腔健康",
+      "primary_topic": "consumer_lifestyle",
+      "related_topics": [],
+      "importance_score": 4,
+      "importance_factors": {
+        "topical": 1,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T04:21:16+00:00",
+      "updated_at": "2026-12-07T04:21:16+00:00",
+      "article_urls": [
+        "https://tw.news.yahoo.com/%E7%A3%A8%E7%89%99%E9%A0%AD%E7%97%9B%E9%86%92%E4%BE%86%E9%82%84%E6%98%AF%E7%B4%AF-%E7%89%99%E9%86%AB%E4%B8%AD%E9%86%AB%E8%B7%A8%E7%A7%91%E8%A7%A3%E6%9E%90%E5%91%BC%E5%90%B8%E8%88%87%E5%8F%A3%E8%85%94%E5%81%A5%E5%BA%B7-122116260.html"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "磨牙頭痛醒來還是累 牙醫中醫跨科解析呼吸與口腔健康",
+          "url": "https://tw.news.yahoo.com/%E7%A3%A8%E7%89%99%E9%A0%AD%E7%97%9B%E9%86%92%E4%BE%86%E9%82%84%E6%98%AF%E7%B4%AF-%E7%89%99%E9%86%AB%E4%B8%AD%E9%86%AB%E8%B7%A8%E7%A7%91%E8%A7%A3%E6%9E%90%E5%91%BC%E5%90%B8%E8%88%87%E5%8F%A3%E8%85%94%E5%81%A5%E5%BA%B7-122116260.html",
+          "source": "Yahoo奇摩新聞",
+          "published_at": "2026-12-07T04:21:16+00:00",
+          "source_type": "media",
+          "content_access": "headline_only",
+          "source_group": "yahoo-health",
+          "source_domain": "tw.news.yahoo.com"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "磨牙頭痛醒來還是累 牙醫中醫跨科解析呼吸與口腔健康",
+          "article_urls": [
+            "https://tw.news.yahoo.com/%E7%A3%A8%E7%89%99%E9%A0%AD%E7%97%9B%E9%86%92%E4%BE%86%E9%82%84%E6%98%AF%E7%B4%AF-%E7%89%99%E9%86%AB%E4%B8%AD%E9%86%AB%E8%B7%A8%E7%A7%91%E8%A7%A3%E6%9E%90%E5%91%BC%E5%90%B8%E8%88%87%E5%8F%A3%E8%85%94%E5%81%A5%E5%BA%B7-122116260.html"
+          ],
+          "source_groups": [
+            "yahoo-health"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "實際採用情況、消費者反應及後續服務變化",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-e247470dcd3112",
+      "aliases": [],
+      "title": "韓國家AI資料中心遭駭　輝達GPU驅動程式漏洞疑成破口",
+      "primary_topic": "technology_ai",
+      "related_topics": [],
+      "importance_score": 4,
+      "importance_factors": {
+        "topical": 1,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T02:29:37+00:00",
+      "updated_at": "2026-12-07T02:29:37+00:00",
+      "article_urls": [
+        "https://tw.news.yahoo.com/%E9%9F%93%E5%9C%8B%E5%AE%B6ai%E8%B3%87%E6%96%99%E4%B8%AD%E5%BF%83%E9%81%AD%E9%A7%AD-%E8%BC%9D%E9%81%94gpu%E9%A9%85%E5%8B%95%E7%A8%8B%E5%BC%8F%E6%BC%8F%E6%B4%9E%E7%96%91%E6%88%90%E7%A0%B4%E5%8F%A3-102937609.html"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "韓國家AI資料中心遭駭　輝達GPU驅動程式漏洞疑成破口",
+          "url": "https://tw.news.yahoo.com/%E9%9F%93%E5%9C%8B%E5%AE%B6ai%E8%B3%87%E6%96%99%E4%B8%AD%E5%BF%83%E9%81%AD%E9%A7%AD-%E8%BC%9D%E9%81%94gpu%E9%A9%85%E5%8B%95%E7%A8%8B%E5%BC%8F%E6%BC%8F%E6%B4%9E%E7%96%91%E6%88%90%E7%A0%B4%E5%8F%A3-102937609.html",
+          "source": "Yahoo奇摩新聞",
+          "published_at": "2026-12-07T02:29:37+00:00",
+          "source_type": "media",
+          "content_access": "headline_only",
+          "source_group": "yahoo-technology",
+          "source_domain": "tw.news.yahoo.com"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "韓國家AI資料中心遭駭　輝達GPU驅動程式漏洞疑成破口",
+          "article_urls": [
+            "https://tw.news.yahoo.com/%E9%9F%93%E5%9C%8B%E5%AE%B6ai%E8%B3%87%E6%96%99%E4%B8%AD%E5%BF%83%E9%81%AD%E9%A7%AD-%E8%BC%9D%E9%81%94gpu%E9%A9%85%E5%8B%95%E7%A8%8B%E5%BC%8F%E6%BC%8F%E6%B4%9E%E7%96%91%E6%88%90%E7%A0%B4%E5%8F%A3-102937609.html"
+          ],
+          "source_groups": [
+            "yahoo-technology"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "後續產品實際應用、技術能力及官方更新",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-2cbf07216b36f7",
+      "aliases": [],
+      "title": "合利他命是藥品非保健食品　藥師：不建議長期服用",
+      "primary_topic": "consumer_lifestyle",
+      "related_topics": [],
+      "importance_score": 4,
+      "importance_factors": {
+        "topical": 1,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T01:32:27+00:00",
+      "updated_at": "2026-12-07T01:32:27+00:00",
+      "article_urls": [
+        "https://tw.news.yahoo.com/%E5%90%88%E5%88%A9%E4%BB%96%E5%91%BD%E6%98%AF%E8%97%A5%E5%93%81%E9%9D%9E%E4%BF%9D%E5%81%A5%E9%A3%9F%E5%93%81-%E8%97%A5%E5%B8%AB-%E4%B8%8D%E5%BB%BA%E8%AD%B0%E9%95%B7%E6%9C%9F%E6%9C%8D%E7%94%A8-093227568.html"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "合利他命是藥品非保健食品　藥師：不建議長期服用",
+          "url": "https://tw.news.yahoo.com/%E5%90%88%E5%88%A9%E4%BB%96%E5%91%BD%E6%98%AF%E8%97%A5%E5%93%81%E9%9D%9E%E4%BF%9D%E5%81%A5%E9%A3%9F%E5%93%81-%E8%97%A5%E5%B8%AB-%E4%B8%8D%E5%BB%BA%E8%AD%B0%E9%95%B7%E6%9C%9F%E6%9C%8D%E7%94%A8-093227568.html",
+          "source": "Yahoo奇摩新聞",
+          "published_at": "2026-12-07T01:32:27+00:00",
+          "source_type": "media",
+          "content_access": "headline_only",
+          "source_group": "yahoo-health",
+          "source_domain": "tw.news.yahoo.com"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "合利他命是藥品非保健食品　藥師：不建議長期服用",
+          "article_urls": [
+            "https://tw.news.yahoo.com/%E5%90%88%E5%88%A9%E4%BB%96%E5%91%BD%E6%98%AF%E8%97%A5%E5%93%81%E9%9D%9E%E4%BF%9D%E5%81%A5%E9%A3%9F%E5%93%81-%E8%97%A5%E5%B8%AB-%E4%B8%8D%E5%BB%BA%E8%AD%B0%E9%95%B7%E6%9C%9F%E6%9C%8D%E7%94%A8-093227568.html"
+          ],
+          "source_groups": [
+            "yahoo-health"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "實際採用情況、消費者反應及後續服務變化",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-55815f78297807",
+      "aliases": [],
+      "title": "泰國力拚太空自主　研議太空港發展、盼與台灣探索合作",
+      "primary_topic": "technology_ai",
+      "related_topics": [],
+      "importance_score": 4,
+      "importance_factors": {
+        "topical": 1,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T01:27:14+00:00",
+      "updated_at": "2026-12-07T01:27:14+00:00",
+      "article_urls": [
+        "https://tw.news.yahoo.com/%E6%B3%B0%E5%9C%8B%E5%8A%9B%E6%8B%9A%E5%A4%AA%E7%A9%BA%E8%87%AA%E4%B8%BB-%E7%A0%94%E8%AD%B0%E5%A4%AA%E7%A9%BA%E6%B8%AF%E7%99%BC%E5%B1%95-%E7%9B%BC%E8%88%87%E5%8F%B0%E7%81%A3%E6%8E%A2%E7%B4%A2%E5%90%88%E4%BD%9C-092714238.html"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "泰國力拚太空自主　研議太空港發展、盼與台灣探索合作",
+          "url": "https://tw.news.yahoo.com/%E6%B3%B0%E5%9C%8B%E5%8A%9B%E6%8B%9A%E5%A4%AA%E7%A9%BA%E8%87%AA%E4%B8%BB-%E7%A0%94%E8%AD%B0%E5%A4%AA%E7%A9%BA%E6%B8%AF%E7%99%BC%E5%B1%95-%E7%9B%BC%E8%88%87%E5%8F%B0%E7%81%A3%E6%8E%A2%E7%B4%A2%E5%90%88%E4%BD%9C-092714238.html",
+          "source": "Yahoo奇摩新聞",
+          "published_at": "2026-12-07T01:27:14+00:00",
+          "source_type": "media",
+          "content_access": "headline_only",
+          "source_group": "yahoo-technology",
+          "source_domain": "tw.news.yahoo.com"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "泰國力拚太空自主　研議太空港發展、盼與台灣探索合作",
+          "article_urls": [
+            "https://tw.news.yahoo.com/%E6%B3%B0%E5%9C%8B%E5%8A%9B%E6%8B%9A%E5%A4%AA%E7%A9%BA%E8%87%AA%E4%B8%BB-%E7%A0%94%E8%AD%B0%E5%A4%AA%E7%A9%BA%E6%B8%AF%E7%99%BC%E5%B1%95-%E7%9B%BC%E8%88%87%E5%8F%B0%E7%81%A3%E6%8E%A2%E7%B4%A2%E5%90%88%E4%BD%9C-092714238.html"
+          ],
+          "source_groups": [
+            "yahoo-technology"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "後續產品實際應用、技術能力及官方更新",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-c0e98b5685ca46",
+      "aliases": [],
+      "title": "NASA將公布羅曼太空望遠鏡首批影像　揭探索宇宙全新視野",
+      "primary_topic": "technology_ai",
+      "related_topics": [],
+      "importance_score": 4,
+      "importance_factors": {
+        "topical": 1,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T01:01:44+00:00",
+      "updated_at": "2026-12-07T01:01:44+00:00",
+      "article_urls": [
+        "https://tw.news.yahoo.com/nasa%E5%B0%87%E5%85%AC%E5%B8%83%E7%BE%85%E6%9B%BC%E5%A4%AA%E7%A9%BA%E6%9C%9B%E9%81%A0%E9%8F%A1%E9%A6%96%E6%89%B9%E5%BD%B1%E5%83%8F-%E6%8F%AD%E6%8E%A2%E7%B4%A2%E5%AE%87%E5%AE%99%E5%85%A8%E6%96%B0%E8%A6%96%E9%87%8E-090144792.html"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "NASA將公布羅曼太空望遠鏡首批影像　揭探索宇宙全新視野",
+          "url": "https://tw.news.yahoo.com/nasa%E5%B0%87%E5%85%AC%E5%B8%83%E7%BE%85%E6%9B%BC%E5%A4%AA%E7%A9%BA%E6%9C%9B%E9%81%A0%E9%8F%A1%E9%A6%96%E6%89%B9%E5%BD%B1%E5%83%8F-%E6%8F%AD%E6%8E%A2%E7%B4%A2%E5%AE%87%E5%AE%99%E5%85%A8%E6%96%B0%E8%A6%96%E9%87%8E-090144792.html",
+          "source": "Yahoo奇摩新聞",
+          "published_at": "2026-12-07T01:01:44+00:00",
+          "source_type": "media",
+          "content_access": "headline_only",
+          "source_group": "yahoo-technology",
+          "source_domain": "tw.news.yahoo.com"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "NASA將公布羅曼太空望遠鏡首批影像　揭探索宇宙全新視野",
+          "article_urls": [
+            "https://tw.news.yahoo.com/nasa%E5%B0%87%E5%85%AC%E5%B8%83%E7%BE%85%E6%9B%BC%E5%A4%AA%E7%A9%BA%E6%9C%9B%E9%81%A0%E9%8F%A1%E9%A6%96%E6%89%B9%E5%BD%B1%E5%83%8F-%E6%8F%AD%E6%8E%A2%E7%B4%A2%E5%AE%87%E5%AE%99%E5%85%A8%E6%96%B0%E8%A6%96%E9%87%8E-090144792.html"
+          ],
+          "source_groups": [
+            "yahoo-technology"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "後續產品實際應用、技術能力及官方更新",
       "interpretation_label": "觀察方向，非已證實結論或投資建議",
       "origin_priority": "media_index"
     },
@@ -3003,682 +3995,6 @@
       "origin_priority": "media_index"
     },
     {
-      "id": "trend-672c6a18f9f59f",
-      "aliases": [],
-      "title": "批年改哭窮！李來希住五星旅館吃泡麵稱「景氣差」 池上人不忍了",
-      "primary_topic": "consumer_lifestyle",
-      "related_topics": [],
-      "importance_score": 4,
-      "importance_factors": {
-        "topical": 1,
-        "impact": 0,
-        "recency": 2,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-12-06T14:31:52+00:00",
-      "updated_at": "2026-12-06T14:31:52+00:00",
-      "article_urls": [
-        "https://news.ltn.com.tw/news/life/breakingnews/5664966"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "批年改哭窮！李來希住五星旅館吃泡麵稱「景氣差」 池上人不忍了",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5664966",
-          "source": "自由時報",
-          "published_at": "2026-12-06T14:31:52+00:00",
-          "source_type": "media",
-          "content_access": "excerpt",
-          "source_group": "ltn-life",
-          "source_domain": "news.ltn.com.tw"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "批年改哭窮！李來希住五星旅館吃泡麵稱「景氣差」 池上人不忍了",
-          "article_urls": [
-            "https://news.ltn.com.tw/news/life/breakingnews/5664966"
-          ],
-          "source_groups": [
-            "ltn-life"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "media_reports_only",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "實際採用情況、消費者反應及後續服務變化",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "media_index"
-    },
-    {
-      "id": "trend-f565f465651547",
-      "aliases": [],
-      "title": "中國海警「暗船」侵擾東沙海域  台南艦近距離對峙中",
-      "primary_topic": "politics_policy",
-      "related_topics": [],
-      "importance_score": 4,
-      "importance_factors": {
-        "topical": 1,
-        "impact": 0,
-        "recency": 2,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-12-06T14:09:17+00:00",
-      "updated_at": "2026-12-06T14:09:17+00:00",
-      "article_urls": [
-        "https://news.ltn.com.tw/news/politics/breakingnews/5664964"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "中國海警「暗船」侵擾東沙海域  台南艦近距離對峙中",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5664964",
-          "source": "自由時報",
-          "published_at": "2026-12-06T14:09:17+00:00",
-          "source_type": "media",
-          "content_access": "excerpt",
-          "source_group": "ltn-politics",
-          "source_domain": "news.ltn.com.tw"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "中國海警「暗船」侵擾東沙海域  台南艦近距離對峙中",
-          "article_urls": [
-            "https://news.ltn.com.tw/news/politics/breakingnews/5664964"
-          ],
-          "source_groups": [
-            "ltn-politics"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "media_reports_only",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "正式政策文本、施行日期及後續配套",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "media_index"
-    },
-    {
-      "id": "trend-e32efccf867419",
-      "aliases": [],
-      "title": "境內中國地下警察站暴增3倍  加拿大反干預制度挨批失靈",
-      "primary_topic": "politics_policy",
-      "related_topics": [],
-      "importance_score": 4,
-      "importance_factors": {
-        "topical": 1,
-        "impact": 0,
-        "recency": 2,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-12-06T14:02:49+00:00",
-      "updated_at": "2026-12-06T14:02:49+00:00",
-      "article_urls": [
-        "https://news.ltn.com.tw/news/world/breakingnews/5664957"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "境內中國地下警察站暴增3倍  加拿大反干預制度挨批失靈",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5664957",
-          "source": "自由時報",
-          "published_at": "2026-12-06T14:02:49+00:00",
-          "source_type": "media",
-          "content_access": "excerpt",
-          "source_group": "ltn-world",
-          "source_domain": "news.ltn.com.tw"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "境內中國地下警察站暴增3倍  加拿大反干預制度挨批失靈",
-          "article_urls": [
-            "https://news.ltn.com.tw/news/world/breakingnews/5664957"
-          ],
-          "source_groups": [
-            "ltn-world"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "media_reports_only",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "正式政策文本、施行日期及後續配套",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "media_index"
-    },
-    {
-      "id": "trend-37f92bd1f9663e",
-      "aliases": [],
-      "title": "廢墟變文化園區！彰化中興莊有全台唯一眷村旅館 29家餐飲文創進駐",
-      "primary_topic": "consumer_lifestyle",
-      "related_topics": [],
-      "importance_score": 4,
-      "importance_factors": {
-        "topical": 1,
-        "impact": 0,
-        "recency": 2,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-12-06T13:14:57+00:00",
-      "updated_at": "2026-12-06T13:14:57+00:00",
-      "article_urls": [
-        "https://news.ltn.com.tw/news/life/breakingnews/5664888"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "廢墟變文化園區！彰化中興莊有全台唯一眷村旅館 29家餐飲文創進駐",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5664888",
-          "source": "自由時報",
-          "published_at": "2026-12-06T13:14:57+00:00",
-          "source_type": "media",
-          "content_access": "excerpt",
-          "source_group": "ltn-life",
-          "source_domain": "news.ltn.com.tw"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "廢墟變文化園區！彰化中興莊有全台唯一眷村旅館 29家餐飲文創進駐",
-          "article_urls": [
-            "https://news.ltn.com.tw/news/life/breakingnews/5664888"
-          ],
-          "source_groups": [
-            "ltn-life"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "media_reports_only",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "實際採用情況、消費者反應及後續服務變化",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "media_index"
-    },
-    {
-      "id": "trend-f4c6b48a611d21",
-      "aliases": [],
-      "title": "輝達傳查台廠出貨鏈、ODM壓力測試來了!   台股恐臨四萬點保衛戰",
-      "primary_topic": "global_finance",
-      "related_topics": [],
-      "importance_score": 4,
-      "importance_factors": {
-        "topical": 1,
-        "impact": 0,
-        "recency": 2,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-12-06T08:30:00+00:00",
-      "updated_at": "2026-12-06T08:30:00+00:00",
-      "article_urls": [
-        "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E5%82%B3%E6%9F%A5%E5%8F%B0%E5%BB%A0%E5%87%BA%E8%B2%A8%E9%8F%88-odm%E5%A3%93%E5%8A%9B%E6%B8%AC%E8%A9%A6%E4%BE%86%E4%BA%86-%E5%8F%B0%E8%82%A1%E6%81%90%E8%87%A8%E5%9B%9B%E8%90%AC%E9%BB%9E%E4%BF%9D%E8%A1%9B%E6%88%B0-163000250.html"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "輝達傳查台廠出貨鏈、ODM壓力測試來了!   台股恐臨四萬點保衛戰",
-          "url": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E5%82%B3%E6%9F%A5%E5%8F%B0%E5%BB%A0%E5%87%BA%E8%B2%A8%E9%8F%88-odm%E5%A3%93%E5%8A%9B%E6%B8%AC%E8%A9%A6%E4%BE%86%E4%BA%86-%E5%8F%B0%E8%82%A1%E6%81%90%E8%87%A8%E5%9B%9B%E8%90%AC%E9%BB%9E%E4%BF%9D%E8%A1%9B%E6%88%B0-163000250.html",
-          "source": "Yahoo奇摩新聞",
-          "published_at": "2026-12-06T08:30:00+00:00",
-          "source_type": "media",
-          "content_access": "headline_only",
-          "source_group": "yahoo-finance",
-          "source_domain": "tw.news.yahoo.com"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "輝達傳查台廠出貨鏈、ODM壓力測試來了!   台股恐臨四萬點保衛戰",
-          "article_urls": [
-            "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E5%82%B3%E6%9F%A5%E5%8F%B0%E5%BB%A0%E5%87%BA%E8%B2%A8%E9%8F%88-odm%E5%A3%93%E5%8A%9B%E6%B8%AC%E8%A9%A6%E4%BE%86%E4%BA%86-%E5%8F%B0%E8%82%A1%E6%81%90%E8%87%A8%E5%9B%9B%E8%90%AC%E9%BB%9E%E4%BF%9D%E8%A1%9B%E6%88%B0-163000250.html"
-          ],
-          "source_groups": [
-            "yahoo-finance"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "media_reports_only",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "後續公布的官方指標與政策決議",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "media_index"
-    },
-    {
-      "id": "trend-2b8b1fdcee39a5",
-      "aliases": [],
-      "title": "台股開盤慘？專家揭週末「有3個鬼故事」：恐慌會互相傳染",
-      "primary_topic": "global_finance",
-      "related_topics": [],
-      "importance_score": 4,
-      "importance_factors": {
-        "topical": 1,
-        "impact": 0,
-        "recency": 2,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-12-06T07:18:00+00:00",
-      "updated_at": "2026-12-06T07:18:00+00:00",
-      "article_urls": [
-        "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%96%8B%E7%9B%A4%E6%85%98-%E5%B0%88%E5%AE%B6%E6%8F%AD%E9%80%B1%E6%9C%AB-%E6%9C%893%E5%80%8B%E9%AC%BC%E6%95%85%E4%BA%8B-%E6%81%90%E6%85%8C%E6%9C%83%E4%BA%92%E7%9B%B8%E5%82%B3%E6%9F%93-151800242.html"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "台股開盤慘？專家揭週末「有3個鬼故事」：恐慌會互相傳染",
-          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%96%8B%E7%9B%A4%E6%85%98-%E5%B0%88%E5%AE%B6%E6%8F%AD%E9%80%B1%E6%9C%AB-%E6%9C%893%E5%80%8B%E9%AC%BC%E6%95%85%E4%BA%8B-%E6%81%90%E6%85%8C%E6%9C%83%E4%BA%92%E7%9B%B8%E5%82%B3%E6%9F%93-151800242.html",
-          "source": "Yahoo奇摩新聞",
-          "published_at": "2026-12-06T07:18:00+00:00",
-          "source_type": "media",
-          "content_access": "headline_only",
-          "source_group": "yahoo-finance",
-          "source_domain": "tw.news.yahoo.com"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "台股開盤慘？專家揭週末「有3個鬼故事」：恐慌會互相傳染",
-          "article_urls": [
-            "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%96%8B%E7%9B%A4%E6%85%98-%E5%B0%88%E5%AE%B6%E6%8F%AD%E9%80%B1%E6%9C%AB-%E6%9C%893%E5%80%8B%E9%AC%BC%E6%95%85%E4%BA%8B-%E6%81%90%E6%85%8C%E6%9C%83%E4%BA%92%E7%9B%B8%E5%82%B3%E6%9F%93-151800242.html"
-          ],
-          "source_groups": [
-            "yahoo-finance"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "media_reports_only",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "後續公布的官方指標與政策決議",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "media_index"
-    },
-    {
-      "id": "trend-9e2976b38b6786",
-      "aliases": [],
-      "title": "台股能喘口氣了？司法部長替黃仁勳背書　輝達暗盤股價狂噴",
-      "primary_topic": "global_finance",
-      "related_topics": [],
-      "importance_score": 4,
-      "importance_factors": {
-        "topical": 1,
-        "impact": 0,
-        "recency": 2,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-12-06T06:54:00+00:00",
-      "updated_at": "2026-12-06T06:54:00+00:00",
-      "article_urls": [
-        "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E8%83%BD%E5%96%98%E5%8F%A3%E6%B0%A3%E4%BA%86-%E5%8F%B8%E6%B3%95%E9%83%A8%E9%95%B7%E6%9B%BF%E9%BB%83%E4%BB%81%E5%8B%B3%E8%83%8C%E6%9B%B8-%E8%BC%9D%E9%81%94%E6%9A%97%E7%9B%A4%E8%82%A1%E5%83%B9%E7%8B%82%E5%99%B4-145400039.html"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "台股能喘口氣了？司法部長替黃仁勳背書　輝達暗盤股價狂噴",
-          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E8%83%BD%E5%96%98%E5%8F%A3%E6%B0%A3%E4%BA%86-%E5%8F%B8%E6%B3%95%E9%83%A8%E9%95%B7%E6%9B%BF%E9%BB%83%E4%BB%81%E5%8B%B3%E8%83%8C%E6%9B%B8-%E8%BC%9D%E9%81%94%E6%9A%97%E7%9B%A4%E8%82%A1%E5%83%B9%E7%8B%82%E5%99%B4-145400039.html",
-          "source": "Yahoo奇摩新聞",
-          "published_at": "2026-12-06T06:54:00+00:00",
-          "source_type": "media",
-          "content_access": "headline_only",
-          "source_group": "yahoo-finance",
-          "source_domain": "tw.news.yahoo.com"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "台股能喘口氣了？司法部長替黃仁勳背書　輝達暗盤股價狂噴",
-          "article_urls": [
-            "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E8%83%BD%E5%96%98%E5%8F%A3%E6%B0%A3%E4%BA%86-%E5%8F%B8%E6%B3%95%E9%83%A8%E9%95%B7%E6%9B%BF%E9%BB%83%E4%BB%81%E5%8B%B3%E8%83%8C%E6%9B%B8-%E8%BC%9D%E9%81%94%E6%9A%97%E7%9B%A4%E8%82%A1%E5%83%B9%E7%8B%82%E5%99%B4-145400039.html"
-          ],
-          "source_groups": [
-            "yahoo-finance"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "media_reports_only",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "後續公布的官方指標與政策決議",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "media_index"
-    },
-    {
-      "id": "trend-5366274c0f4c90",
-      "aliases": [],
-      "title": "宜蘭大同鄉長選舉勝負僅差2票 宜蘭地院明重新計票",
-      "primary_topic": "politics_policy",
-      "related_topics": [],
-      "importance_score": 4,
-      "importance_factors": {
-        "topical": 1,
-        "impact": 0,
-        "recency": 2,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-12-06T05:52:19+00:00",
-      "updated_at": "2026-12-06T05:52:19+00:00",
-      "article_urls": [
-        "https://news.ltn.com.tw/news/politics/breakingnews/5664602"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "宜蘭大同鄉長選舉勝負僅差2票 宜蘭地院明重新計票",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5664602",
-          "source": "自由時報",
-          "published_at": "2026-12-06T05:52:19+00:00",
-          "source_type": "media",
-          "content_access": "excerpt",
-          "source_group": "ltn-politics",
-          "source_domain": "news.ltn.com.tw"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "宜蘭大同鄉長選舉勝負僅差2票 宜蘭地院明重新計票",
-          "article_urls": [
-            "https://news.ltn.com.tw/news/politics/breakingnews/5664602"
-          ],
-          "source_groups": [
-            "ltn-politics"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "media_reports_only",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "正式政策文本、施行日期及後續配套",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "media_index"
-    },
-    {
-      "id": "trend-3399acc7c80b6a",
-      "aliases": [],
-      "title": "聯邦台灣精彩50ETF連結基金7日開募  10元親民價入手台股50強",
-      "primary_topic": "global_finance",
-      "related_topics": [],
-      "importance_score": 4,
-      "importance_factors": {
-        "topical": 1,
-        "impact": 0,
-        "recency": 2,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-12-06T05:45:48+00:00",
-      "updated_at": "2026-12-06T05:45:48+00:00",
-      "article_urls": [
-        "https://ec.ltn.com.tw/article/breakingnews/5664581"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "聯邦台灣精彩50ETF連結基金7日開募  10元親民價入手台股50強",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5664581",
-          "source": "自由時報",
-          "published_at": "2026-12-06T05:45:48+00:00",
-          "source_type": "media",
-          "content_access": "excerpt",
-          "source_group": "ltn-business",
-          "source_domain": "ec.ltn.com.tw"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "聯邦台灣精彩50ETF連結基金7日開募  10元親民價入手台股50強",
-          "article_urls": [
-            "https://ec.ltn.com.tw/article/breakingnews/5664581"
-          ],
-          "source_groups": [
-            "ltn-business"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "media_reports_only",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "後續公布的官方指標與政策決議",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "media_index"
-    },
-    {
-      "id": "trend-795f3e059b8eea",
-      "aliases": [],
-      "title": "近2000輛輕檔車大會師移師嘉縣 結合公益、交通安全提倡陽光騎士形象",
-      "primary_topic": "consumer_lifestyle",
-      "related_topics": [],
-      "importance_score": 4,
-      "importance_factors": {
-        "topical": 1,
-        "impact": 0,
-        "recency": 2,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-12-06T05:35:59+00:00",
-      "updated_at": "2026-12-06T05:35:59+00:00",
-      "article_urls": [
-        "https://news.ltn.com.tw/news/life/breakingnews/5664566"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "近2000輛輕檔車大會師移師嘉縣 結合公益、交通安全提倡陽光騎士形象",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5664566",
-          "source": "自由時報",
-          "published_at": "2026-12-06T05:35:59+00:00",
-          "source_type": "media",
-          "content_access": "excerpt",
-          "source_group": "ltn-life",
-          "source_domain": "news.ltn.com.tw"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "近2000輛輕檔車大會師移師嘉縣 結合公益、交通安全提倡陽光騎士形象",
-          "article_urls": [
-            "https://news.ltn.com.tw/news/life/breakingnews/5664566"
-          ],
-          "source_groups": [
-            "ltn-life"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "media_reports_only",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "實際採用情況、消費者反應及後續服務變化",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "media_index"
-    },
-    {
-      "id": "trend-2e076adf5182f0",
-      "aliases": [],
-      "title": "游錫堃讚「台灣偉大總統」 陳水扁曝新書發表心情複雜原因",
-      "primary_topic": "politics_policy",
-      "related_topics": [],
-      "importance_score": 4,
-      "importance_factors": {
-        "topical": 1,
-        "impact": 0,
-        "recency": 2,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-12-06T05:13:55+00:00",
-      "updated_at": "2026-12-06T05:13:55+00:00",
-      "article_urls": [
-        "https://news.ltn.com.tw/news/politics/breakingnews/5664563"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "游錫堃讚「台灣偉大總統」 陳水扁曝新書發表心情複雜原因",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5664563",
-          "source": "自由時報",
-          "published_at": "2026-12-06T05:13:55+00:00",
-          "source_type": "media",
-          "content_access": "excerpt",
-          "source_group": "ltn-politics",
-          "source_domain": "news.ltn.com.tw"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "游錫堃讚「台灣偉大總統」 陳水扁曝新書發表心情複雜原因",
-          "article_urls": [
-            "https://news.ltn.com.tw/news/politics/breakingnews/5664563"
-          ],
-          "source_groups": [
-            "ltn-politics"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "media_reports_only",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "正式政策文本、施行日期及後續配套",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "media_index"
-    },
-    {
-      "id": "trend-dff4dcbba08c91",
-      "aliases": [],
-      "title": "南韓首爾名校中國留學生涉詐騙送辦 供稱每次可拿4千元",
-      "primary_topic": "politics_policy",
-      "related_topics": [],
-      "importance_score": 4,
-      "importance_factors": {
-        "topical": 1,
-        "impact": 0,
-        "recency": 2,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-12-06T04:01:28+00:00",
-      "updated_at": "2026-12-06T04:01:28+00:00",
-      "article_urls": [
-        "https://news.ltn.com.tw/news/world/breakingnews/5664470"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "南韓首爾名校中國留學生涉詐騙送辦 供稱每次可拿4千元",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5664470",
-          "source": "自由時報",
-          "published_at": "2026-12-06T04:01:28+00:00",
-          "source_type": "media",
-          "content_access": "excerpt",
-          "source_group": "ltn-world",
-          "source_domain": "news.ltn.com.tw"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "南韓首爾名校中國留學生涉詐騙送辦 供稱每次可拿4千元",
-          "article_urls": [
-            "https://news.ltn.com.tw/news/world/breakingnews/5664470"
-          ],
-          "source_groups": [
-            "ltn-world"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "media_reports_only",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "正式政策文本、施行日期及後續配套",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "media_index"
-    },
-    {
-      "id": "trend-716d36b1bb1b00",
-      "aliases": [],
-      "title": "宜蘭抹茶山爆「香香部隊」亂象 聖母山莊淪過夜旅館",
-      "primary_topic": "consumer_lifestyle",
-      "related_topics": [],
-      "importance_score": 4,
-      "importance_factors": {
-        "topical": 1,
-        "impact": 0,
-        "recency": 2,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-12-06T03:53:35+00:00",
-      "updated_at": "2026-12-06T03:53:35+00:00",
-      "article_urls": [
-        "https://news.ltn.com.tw/news/life/breakingnews/5664469"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "宜蘭抹茶山爆「香香部隊」亂象 聖母山莊淪過夜旅館",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5664469",
-          "source": "自由時報",
-          "published_at": "2026-12-06T03:53:35+00:00",
-          "source_type": "media",
-          "content_access": "excerpt",
-          "source_group": "ltn-life",
-          "source_domain": "news.ltn.com.tw"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "宜蘭抹茶山爆「香香部隊」亂象 聖母山莊淪過夜旅館",
-          "article_urls": [
-            "https://news.ltn.com.tw/news/life/breakingnews/5664469"
-          ],
-          "source_groups": [
-            "ltn-life"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "media_reports_only",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "實際採用情況、消費者反應及後續服務變化",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "media_index"
-    },
-    {
       "id": "trend-8dcdadc7faff85",
       "aliases": [],
       "title": "臺灣主權AI訓練語料庫上線將滿一周年　公私協力推動語料成長逾10倍",
@@ -3835,58 +4151,6 @@
       "origin_priority": "primary_source"
     },
     {
-      "id": "trend-acd6f6fd3dd8c2",
-      "aliases": [],
-      "title": "AI基礎設施建置擴大  115年第3季電腦及資訊服務業營業額年增近2成",
-      "primary_topic": "technology_ai",
-      "related_topics": [],
-      "importance_score": 3,
-      "importance_factors": {
-        "topical": 1,
-        "impact": 0,
-        "recency": 1,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-11-29T16:00:00+00:00",
-      "updated_at": "2026-11-29T16:00:00+00:00",
-      "article_urls": [
-        "https://moda.gov.tw/ADI/news/latest-news/21690"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "AI基礎設施建置擴大  115年第3季電腦及資訊服務業營業額年增近2成",
-          "url": "https://moda.gov.tw/ADI/news/latest-news/21690",
-          "source": "數位產業署",
-          "published_at": "2026-11-29T16:00:00+00:00",
-          "source_type": "official",
-          "content_access": "licensed_full_text",
-          "source_group": "adi",
-          "source_domain": "moda.gov.tw"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "AI基礎設施建置擴大  115年第3季電腦及資訊服務業營業額年增近2成",
-          "article_urls": [
-            "https://moda.gov.tw/ADI/news/latest-news/21690"
-          ],
-          "source_groups": [
-            "adi"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "primary_source_available",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "後續產品實際應用、技術能力及官方更新",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "primary_source"
-    },
-    {
       "id": "trend-37a9c1b9cb08af",
       "aliases": [],
       "title": "「中華民國（臺灣）外交部與貝里斯外交暨外貿部外交人員訓練及交流合作協定」准予備查 深化雙邊友好關係",
@@ -3989,6 +4253,422 @@
       "watchpoint": "正式政策文本、施行日期及後續配套",
       "interpretation_label": "觀察方向，非已證實結論或投資建議",
       "origin_priority": "primary_source"
+    },
+    {
+      "id": "trend-dd18a700d7d2a8",
+      "aliases": [],
+      "title": "挺到底！英相允供烏長程巡弋飛彈 澤倫斯基示警俄瞄準歐洲金融中心",
+      "primary_topic": "global_finance",
+      "related_topics": [],
+      "importance_score": 3,
+      "importance_factors": {
+        "topical": 0,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T22:35:48+00:00",
+      "updated_at": "2026-12-07T22:35:48+00:00",
+      "article_urls": [
+        "https://news.ltn.com.tw/news/world/breakingnews/5665978"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "挺到底！英相允供烏長程巡弋飛彈 澤倫斯基示警俄瞄準歐洲金融中心",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5665978",
+          "source": "自由時報",
+          "published_at": "2026-12-07T22:35:48+00:00",
+          "source_type": "media",
+          "content_access": "excerpt",
+          "source_group": "ltn-world",
+          "source_domain": "news.ltn.com.tw"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "挺到底！英相允供烏長程巡弋飛彈 澤倫斯基示警俄瞄準歐洲金融中心",
+          "article_urls": [
+            "https://news.ltn.com.tw/news/world/breakingnews/5665978"
+          ],
+          "source_groups": [
+            "ltn-world"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "後續公布的官方指標與政策決議",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-3d6fac0f628511",
+      "aliases": [],
+      "title": "屏東AI監測偷排廢水 11個月開罰280件",
+      "primary_topic": "technology_ai",
+      "related_topics": [],
+      "importance_score": 3,
+      "importance_factors": {
+        "topical": 0,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T21:30:00+00:00",
+      "updated_at": "2026-12-07T21:30:00+00:00",
+      "article_urls": [
+        "https://news.ltn.com.tw/news/life/paper/1781501"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "屏東AI監測偷排廢水 11個月開罰280件",
+          "url": "https://news.ltn.com.tw/news/life/paper/1781501",
+          "source": "自由時報",
+          "published_at": "2026-12-07T21:30:00+00:00",
+          "source_type": "media",
+          "content_access": "excerpt",
+          "source_group": "ltn-life",
+          "source_domain": "news.ltn.com.tw"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "屏東AI監測偷排廢水 11個月開罰280件",
+          "article_urls": [
+            "https://news.ltn.com.tw/news/life/paper/1781501"
+          ],
+          "source_groups": [
+            "ltn-life"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "後續產品實際應用、技術能力及官方更新",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-f5322abdb25fe0",
+      "aliases": [],
+      "title": "熱門股》資安股發威 安碁資訊新高價",
+      "primary_topic": "technology_ai",
+      "related_topics": [],
+      "importance_score": 3,
+      "importance_factors": {
+        "topical": 0,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T21:30:00+00:00",
+      "updated_at": "2026-12-07T21:30:00+00:00",
+      "article_urls": [
+        "https://ec.ltn.com.tw/article/paper/1781442"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "熱門股》資安股發威 安碁資訊新高價",
+          "url": "https://ec.ltn.com.tw/article/paper/1781442",
+          "source": "自由時報",
+          "published_at": "2026-12-07T21:30:00+00:00",
+          "source_type": "media",
+          "content_access": "excerpt",
+          "source_group": "ltn-business",
+          "source_domain": "ec.ltn.com.tw"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "熱門股》資安股發威 安碁資訊新高價",
+          "article_urls": [
+            "https://ec.ltn.com.tw/article/paper/1781442"
+          ],
+          "source_groups": [
+            "ltn-business"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "後續產品實際應用、技術能力及官方更新",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-1545e3a431c15e",
+      "aliases": [],
+      "title": "輝達太空超級電腦 馬斯克估明年升空",
+      "primary_topic": "technology_ai",
+      "related_topics": [],
+      "importance_score": 3,
+      "importance_factors": {
+        "topical": 0,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T15:30:00+00:00",
+      "updated_at": "2026-12-07T15:30:00+00:00",
+      "article_urls": [
+        "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E5%A4%AA%E7%A9%BA%E8%B6%85%E7%B4%9A%E9%9B%BB%E8%85%A6-%E9%A6%AC%E6%96%AF%E5%85%8B%E4%BC%B0%E6%98%8E%E5%B9%B4%E5%8D%87%E7%A9%BA-233000826.html"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "輝達太空超級電腦 馬斯克估明年升空",
+          "url": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E5%A4%AA%E7%A9%BA%E8%B6%85%E7%B4%9A%E9%9B%BB%E8%85%A6-%E9%A6%AC%E6%96%AF%E5%85%8B%E4%BC%B0%E6%98%8E%E5%B9%B4%E5%8D%87%E7%A9%BA-233000826.html",
+          "source": "Yahoo奇摩新聞",
+          "published_at": "2026-12-07T15:30:00+00:00",
+          "source_type": "media",
+          "content_access": "headline_only",
+          "source_group": "yahoo-finance",
+          "source_domain": "tw.news.yahoo.com"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "輝達太空超級電腦 馬斯克估明年升空",
+          "article_urls": [
+            "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E5%A4%AA%E7%A9%BA%E8%B6%85%E7%B4%9A%E9%9B%BB%E8%85%A6-%E9%A6%AC%E6%96%AF%E5%85%8B%E4%BC%B0%E6%98%8E%E5%B9%B4%E5%8D%87%E7%A9%BA-233000826.html"
+          ],
+          "source_groups": [
+            "yahoo-finance"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "後續產品實際應用、技術能力及官方更新",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-189aae0e806a8b",
+      "aliases": [],
+      "title": "中國人形機器人產業熱轉冷，IPO受阻掀估值修正壓力",
+      "primary_topic": "technology_ai",
+      "related_topics": [],
+      "importance_score": 3,
+      "importance_factors": {
+        "topical": 0,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T15:29:39+00:00",
+      "updated_at": "2026-12-07T15:29:39+00:00",
+      "article_urls": [
+        "https://tw.stock.yahoo.com/news/%E4%B8%AD%E5%9C%8B%E4%BA%BA%E5%BD%A2%E6%A9%9F%E5%99%A8%E4%BA%BA%E7%94%A2%E6%A5%AD%E7%86%B1%E8%BD%89%E5%86%B7-ipo%E5%8F%97%E9%98%BB%E6%8E%80%E4%BC%B0%E5%80%BC%E4%BF%AE%E6%AD%A3%E5%A3%93%E5%8A%9B-232939002.html"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "中國人形機器人產業熱轉冷，IPO受阻掀估值修正壓力",
+          "url": "https://tw.stock.yahoo.com/news/%E4%B8%AD%E5%9C%8B%E4%BA%BA%E5%BD%A2%E6%A9%9F%E5%99%A8%E4%BA%BA%E7%94%A2%E6%A5%AD%E7%86%B1%E8%BD%89%E5%86%B7-ipo%E5%8F%97%E9%98%BB%E6%8E%80%E4%BC%B0%E5%80%BC%E4%BF%AE%E6%AD%A3%E5%A3%93%E5%8A%9B-232939002.html",
+          "source": "Yahoo奇摩新聞",
+          "published_at": "2026-12-07T15:29:39+00:00",
+          "source_type": "media",
+          "content_access": "headline_only",
+          "source_group": "yahoo-finance",
+          "source_domain": "tw.stock.yahoo.com"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "中國人形機器人產業熱轉冷，IPO受阻掀估值修正壓力",
+          "article_urls": [
+            "https://tw.stock.yahoo.com/news/%E4%B8%AD%E5%9C%8B%E4%BA%BA%E5%BD%A2%E6%A9%9F%E5%99%A8%E4%BA%BA%E7%94%A2%E6%A5%AD%E7%86%B1%E8%BD%89%E5%86%B7-ipo%E5%8F%97%E9%98%BB%E6%8E%80%E4%BC%B0%E5%80%BC%E4%BF%AE%E6%AD%A3%E5%A3%93%E5%8A%9B-232939002.html"
+          ],
+          "source_groups": [
+            "yahoo-finance"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "後續產品實際應用、技術能力及官方更新",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-39e9c62d989340",
+      "aliases": [],
+      "title": "摩爾線程近4成股份解禁，多家國資股東暫不減持，完成2萬顆GPU交付",
+      "primary_topic": "semiconductors",
+      "related_topics": [],
+      "importance_score": 3,
+      "importance_factors": {
+        "topical": 0,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T15:28:56+00:00",
+      "updated_at": "2026-12-07T15:28:56+00:00",
+      "article_urls": [
+        "https://tw.stock.yahoo.com/news/%E6%91%A9%E7%88%BE%E7%B7%9A%E7%A8%8B%E8%BF%914%E6%88%90%E8%82%A1%E4%BB%BD%E8%A7%A3%E7%A6%81-%E5%A4%9A%E5%AE%B6%E5%9C%8B%E8%B3%87%E8%82%A1%E6%9D%B1%E6%9A%AB%E4%B8%8D%E6%B8%9B%E6%8C%81-%E5%AE%8C%E6%88%902%E8%90%AC%E9%A1%86gpu%E4%BA%A4%E4%BB%98-232856482.html"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "摩爾線程近4成股份解禁，多家國資股東暫不減持，完成2萬顆GPU交付",
+          "url": "https://tw.stock.yahoo.com/news/%E6%91%A9%E7%88%BE%E7%B7%9A%E7%A8%8B%E8%BF%914%E6%88%90%E8%82%A1%E4%BB%BD%E8%A7%A3%E7%A6%81-%E5%A4%9A%E5%AE%B6%E5%9C%8B%E8%B3%87%E8%82%A1%E6%9D%B1%E6%9A%AB%E4%B8%8D%E6%B8%9B%E6%8C%81-%E5%AE%8C%E6%88%902%E8%90%AC%E9%A1%86gpu%E4%BA%A4%E4%BB%98-232856482.html",
+          "source": "Yahoo奇摩新聞",
+          "published_at": "2026-12-07T15:28:56+00:00",
+          "source_type": "media",
+          "content_access": "headline_only",
+          "source_group": "yahoo-finance",
+          "source_domain": "tw.stock.yahoo.com"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "摩爾線程近4成股份解禁，多家國資股東暫不減持，完成2萬顆GPU交付",
+          "article_urls": [
+            "https://tw.stock.yahoo.com/news/%E6%91%A9%E7%88%BE%E7%B7%9A%E7%A8%8B%E8%BF%914%E6%88%90%E8%82%A1%E4%BB%BD%E8%A7%A3%E7%A6%81-%E5%A4%9A%E5%AE%B6%E5%9C%8B%E8%B3%87%E8%82%A1%E6%9D%B1%E6%9A%AB%E4%B8%8D%E6%B8%9B%E6%8C%81-%E5%AE%8C%E6%88%902%E8%90%AC%E9%A1%86gpu%E4%BA%A4%E4%BB%98-232856482.html"
+          ],
+          "source_groups": [
+            "yahoo-finance"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "供應鏈合作、製程與產能進度及需求變化",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-255f716ad86a93",
+      "aliases": [],
+      "title": "ECB布赫示警AI網路安全風險，全面審查銀行業防禦計畫",
+      "primary_topic": "technology_ai",
+      "related_topics": [],
+      "importance_score": 3,
+      "importance_factors": {
+        "topical": 0,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T15:23:38+00:00",
+      "updated_at": "2026-12-07T15:23:38+00:00",
+      "article_urls": [
+        "https://tw.stock.yahoo.com/news/ecb%E5%B8%83%E8%B5%AB%E7%A4%BA%E8%AD%A6ai%E7%B6%B2%E8%B7%AF%E5%AE%89%E5%85%A8%E9%A2%A8%E9%9A%AA-%E5%85%A8%E9%9D%A2%E5%AF%A9%E6%9F%A5%E9%8A%80%E8%A1%8C%E6%A5%AD%E9%98%B2%E7%A6%A6%E8%A8%88%E7%95%AB-232338029.html"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "ECB布赫示警AI網路安全風險，全面審查銀行業防禦計畫",
+          "url": "https://tw.stock.yahoo.com/news/ecb%E5%B8%83%E8%B5%AB%E7%A4%BA%E8%AD%A6ai%E7%B6%B2%E8%B7%AF%E5%AE%89%E5%85%A8%E9%A2%A8%E9%9A%AA-%E5%85%A8%E9%9D%A2%E5%AF%A9%E6%9F%A5%E9%8A%80%E8%A1%8C%E6%A5%AD%E9%98%B2%E7%A6%A6%E8%A8%88%E7%95%AB-232338029.html",
+          "source": "Yahoo奇摩新聞",
+          "published_at": "2026-12-07T15:23:38+00:00",
+          "source_type": "media",
+          "content_access": "headline_only",
+          "source_group": "yahoo-finance",
+          "source_domain": "tw.stock.yahoo.com"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "ECB布赫示警AI網路安全風險，全面審查銀行業防禦計畫",
+          "article_urls": [
+            "https://tw.stock.yahoo.com/news/ecb%E5%B8%83%E8%B5%AB%E7%A4%BA%E8%AD%A6ai%E7%B6%B2%E8%B7%AF%E5%AE%89%E5%85%A8%E9%A2%A8%E9%9A%AA-%E5%85%A8%E9%9D%A2%E5%AF%A9%E6%9F%A5%E9%8A%80%E8%A1%8C%E6%A5%AD%E9%98%B2%E7%A6%A6%E8%A8%88%E7%95%AB-232338029.html"
+          ],
+          "source_groups": [
+            "yahoo-finance"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "後續產品實際應用、技術能力及官方更新",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
+    },
+    {
+      "id": "trend-503c5b82d47dd1",
+      "aliases": [],
+      "title": "讀冊生活2026百大揭曉　讀者追求人生選擇權",
+      "primary_topic": "consumer_lifestyle",
+      "related_topics": [],
+      "importance_score": 3,
+      "importance_factors": {
+        "topical": 0,
+        "impact": 0,
+        "recency": 2,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-12-07T06:45:36+00:00",
+      "updated_at": "2026-12-07T06:45:36+00:00",
+      "article_urls": [
+        "https://tw.news.yahoo.com/%E8%AE%80%E5%86%8A%E7%94%9F%E6%B4%BB2026%E7%99%BE%E5%A4%A7%E6%8F%AD%E6%9B%89-%E8%AE%80%E8%80%85%E8%BF%BD%E6%B1%82%E4%BA%BA%E7%94%9F%E9%81%B8%E6%93%87%E6%AC%8A-144536832.html"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "讀冊生活2026百大揭曉　讀者追求人生選擇權",
+          "url": "https://tw.news.yahoo.com/%E8%AE%80%E5%86%8A%E7%94%9F%E6%B4%BB2026%E7%99%BE%E5%A4%A7%E6%8F%AD%E6%9B%89-%E8%AE%80%E8%80%85%E8%BF%BD%E6%B1%82%E4%BA%BA%E7%94%9F%E9%81%B8%E6%93%87%E6%AC%8A-144536832.html",
+          "source": "Yahoo奇摩新聞",
+          "published_at": "2026-12-07T06:45:36+00:00",
+          "source_type": "media",
+          "content_access": "headline_only",
+          "source_group": "yahoo-technology",
+          "source_domain": "tw.news.yahoo.com"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "讀冊生活2026百大揭曉　讀者追求人生選擇權",
+          "article_urls": [
+            "https://tw.news.yahoo.com/%E8%AE%80%E5%86%8A%E7%94%9F%E6%B4%BB2026%E7%99%BE%E5%A4%A7%E6%8F%AD%E6%9B%89-%E8%AE%80%E8%80%85%E8%BF%BD%E6%B1%82%E4%BA%BA%E7%94%9F%E9%81%B8%E6%93%87%E6%AC%8A-144536832.html"
+          ],
+          "source_groups": [
+            "yahoo-technology"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "media_reports_only",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "實際採用情況、消費者反應及後續服務變化",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "media_index"
     },
     {
       "id": "trend-057c75a761feb8",
@@ -4251,165 +4931,9 @@
       "origin_priority": "media_index"
     },
     {
-      "id": "trend-69439b8436d21d",
+      "id": "trend-a0d0b68c8a6322",
       "aliases": [],
-      "title": "環境部釋1.4萬本研究報告讓AI訓練 數量全政府機關第一名",
-      "primary_topic": "technology_ai",
-      "related_topics": [],
-      "importance_score": 3,
-      "importance_factors": {
-        "topical": 0,
-        "impact": 0,
-        "recency": 2,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-12-06T10:55:10+00:00",
-      "updated_at": "2026-12-06T10:55:10+00:00",
-      "article_urls": [
-        "https://news.ltn.com.tw/news/life/breakingnews/5664835"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "環境部釋1.4萬本研究報告讓AI訓練 數量全政府機關第一名",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5664835",
-          "source": "自由時報",
-          "published_at": "2026-12-06T10:55:10+00:00",
-          "source_type": "media",
-          "content_access": "excerpt",
-          "source_group": "ltn-life",
-          "source_domain": "news.ltn.com.tw"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "環境部釋1.4萬本研究報告讓AI訓練 數量全政府機關第一名",
-          "article_urls": [
-            "https://news.ltn.com.tw/news/life/breakingnews/5664835"
-          ],
-          "source_groups": [
-            "ltn-life"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "media_reports_only",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "後續產品實際應用、技術能力及官方更新",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "media_index"
-    },
-    {
-      "id": "trend-9002bfae292f2a",
-      "aliases": [],
-      "title": "退休前快檢查！億萬富豪警告「1項支出」最可能毀掉你的晚年生活",
-      "primary_topic": "consumer_lifestyle",
-      "related_topics": [],
-      "importance_score": 3,
-      "importance_factors": {
-        "topical": 0,
-        "impact": 0,
-        "recency": 2,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-12-06T10:07:36+00:00",
-      "updated_at": "2026-12-06T10:07:36+00:00",
-      "article_urls": [
-        "https://ec.ltn.com.tw/article/breakingnews/5664825"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "退休前快檢查！億萬富豪警告「1項支出」最可能毀掉你的晚年生活",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5664825",
-          "source": "自由時報",
-          "published_at": "2026-12-06T10:07:36+00:00",
-          "source_type": "media",
-          "content_access": "excerpt",
-          "source_group": "ltn-business",
-          "source_domain": "ec.ltn.com.tw"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "退休前快檢查！億萬富豪警告「1項支出」最可能毀掉你的晚年生活",
-          "article_urls": [
-            "https://ec.ltn.com.tw/article/breakingnews/5664825"
-          ],
-          "source_groups": [
-            "ltn-business"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "media_reports_only",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "實際採用情況、消費者反應及後續服務變化",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "media_index"
-    },
-    {
-      "id": "trend-6feead7495123c",
-      "aliases": [],
-      "title": "國會拷問還沒完！黃仁勳12/10赴眾院機密聽證會 這1事成焦點",
-      "primary_topic": "politics_policy",
-      "related_topics": [],
-      "importance_score": 3,
-      "importance_factors": {
-        "topical": 0,
-        "impact": 0,
-        "recency": 2,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-12-06T09:30:00+00:00",
-      "updated_at": "2026-12-06T09:30:00+00:00",
-      "article_urls": [
-        "https://ec.ltn.com.tw/article/breakingnews/5664776"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "國會拷問還沒完！黃仁勳12/10赴眾院機密聽證會 這1事成焦點",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5664776",
-          "source": "自由時報",
-          "published_at": "2026-12-06T09:30:00+00:00",
-          "source_type": "media",
-          "content_access": "excerpt",
-          "source_group": "ltn-business",
-          "source_domain": "ec.ltn.com.tw"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "國會拷問還沒完！黃仁勳12/10赴眾院機密聽證會 這1事成焦點",
-          "article_urls": [
-            "https://ec.ltn.com.tw/article/breakingnews/5664776"
-          ],
-          "source_groups": [
-            "ltn-business"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "media_reports_only",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "正式政策文本、施行日期及後續配套",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "media_index"
-    },
-    {
-      "id": "trend-1c9c5548719394",
-      "aliases": [],
-      "title": "抽籤紅包來了！貝爾威勒申購12/8起跑 中籤潛在獲利10.9萬元",
+      "title": "曾想關門大吉！金寶如何一路做到代工業「東南亞王」？林百里、梁次震的「台大幫」創業傳奇",
       "primary_topic": "business_management",
       "related_topics": [],
       "importance_score": 3,
@@ -4420,32 +4944,32 @@
         "sources": 1
       },
       "status": "new",
-      "first_seen_at": "2026-12-06T08:07:26+00:00",
-      "updated_at": "2026-12-06T08:07:26+00:00",
+      "first_seen_at": "2026-12-06T22:23:54+00:00",
+      "updated_at": "2026-12-06T22:23:54+00:00",
       "article_urls": [
-        "https://ec.ltn.com.tw/article/breakingnews/5664720"
+        "https://tw.news.yahoo.com/%E6%9B%BE%E6%83%B3%E9%97%9C%E9%96%80%E5%A4%A7%E5%90%89-%E9%87%91%E5%AF%B6%E5%A6%82%E4%BD%95-%E8%B7%AF%E5%81%9A%E5%88%B0%E4%BB%A3%E5%B7%A5%E6%A5%AD-%E6%9D%B1%E5%8D%97%E4%BA%9E%E7%8E%8B-%E6%9E%97%E7%99%BE%E9%87%8C-062354676.html"
       ],
       "source_count": 1,
       "articles": [
         {
-          "title": "抽籤紅包來了！貝爾威勒申購12/8起跑 中籤潛在獲利10.9萬元",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5664720",
-          "source": "自由時報",
-          "published_at": "2026-12-06T08:07:26+00:00",
+          "title": "曾想關門大吉！金寶如何一路做到代工業「東南亞王」？林百里、梁次震的「台大幫」創業傳奇",
+          "url": "https://tw.news.yahoo.com/%E6%9B%BE%E6%83%B3%E9%97%9C%E9%96%80%E5%A4%A7%E5%90%89-%E9%87%91%E5%AF%B6%E5%A6%82%E4%BD%95-%E8%B7%AF%E5%81%9A%E5%88%B0%E4%BB%A3%E5%B7%A5%E6%A5%AD-%E6%9D%B1%E5%8D%97%E4%BA%9E%E7%8E%8B-%E6%9E%97%E7%99%BE%E9%87%8C-062354676.html",
+          "source": "Yahoo奇摩新聞",
+          "published_at": "2026-12-06T22:23:54+00:00",
           "source_type": "media",
-          "content_access": "excerpt",
-          "source_group": "ltn-business",
-          "source_domain": "ec.ltn.com.tw"
+          "content_access": "headline_only",
+          "source_group": "yahoo-technology",
+          "source_domain": "tw.news.yahoo.com"
         }
       ],
       "headline_groups": [
         {
-          "headline": "抽籤紅包來了！貝爾威勒申購12/8起跑 中籤潛在獲利10.9萬元",
+          "headline": "曾想關門大吉！金寶如何一路做到代工業「東南亞王」？林百里、梁次震的「台大幫」創業傳奇",
           "article_urls": [
-            "https://ec.ltn.com.tw/article/breakingnews/5664720"
+            "https://tw.news.yahoo.com/%E6%9B%BE%E6%83%B3%E9%97%9C%E9%96%80%E5%A4%A7%E5%90%89-%E9%87%91%E5%AF%B6%E5%A6%82%E4%BD%95-%E8%B7%AF%E5%81%9A%E5%88%B0%E4%BB%A3%E5%B7%A5%E6%A5%AD-%E6%9D%B1%E5%8D%97%E4%BA%9E%E7%8E%8B-%E6%9E%97%E7%99%BE%E9%87%8C-062354676.html"
           ],
           "source_groups": [
-            "ltn-business"
+            "yahoo-technology"
           ],
           "status": "similar_headline_only",
           "independently_verified": false
@@ -4455,58 +4979,6 @@
       "independently_verified": false,
       "facts": [],
       "watchpoint": "企業後續公告、執行進度與可衡量成果",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "media_index"
-    },
-    {
-      "id": "trend-c7d5f2997959c1",
-      "aliases": [],
-      "title": "AI紅利外溢傳產！石化、鋼鐵、營造迎新商機　專家揭布局方向",
-      "primary_topic": "technology_ai",
-      "related_topics": [],
-      "importance_score": 3,
-      "importance_factors": {
-        "topical": 0,
-        "impact": 0,
-        "recency": 2,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-12-06T07:04:14+00:00",
-      "updated_at": "2026-12-06T07:04:14+00:00",
-      "article_urls": [
-        "https://tw.stock.yahoo.com/news/ai%E7%B4%85%E5%88%A9%E5%A4%96%E6%BA%A2%E5%82%B3%E7%94%A2-%E7%9F%B3%E5%8C%96-%E9%8B%BC%E9%90%B5-%E7%87%9F%E9%80%A0%E8%BF%8E%E6%96%B0%E5%95%86%E6%A9%9F-%E5%B0%88%E5%AE%B6%E6%8F%AD%E5%B8%83%E5%B1%80%E6%96%B9%E5%90%91-150414615.html"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "AI紅利外溢傳產！石化、鋼鐵、營造迎新商機　專家揭布局方向",
-          "url": "https://tw.stock.yahoo.com/news/ai%E7%B4%85%E5%88%A9%E5%A4%96%E6%BA%A2%E5%82%B3%E7%94%A2-%E7%9F%B3%E5%8C%96-%E9%8B%BC%E9%90%B5-%E7%87%9F%E9%80%A0%E8%BF%8E%E6%96%B0%E5%95%86%E6%A9%9F-%E5%B0%88%E5%AE%B6%E6%8F%AD%E5%B8%83%E5%B1%80%E6%96%B9%E5%90%91-150414615.html",
-          "source": "Yahoo奇摩新聞",
-          "published_at": "2026-12-06T07:04:14+00:00",
-          "source_type": "media",
-          "content_access": "headline_only",
-          "source_group": "yahoo-finance",
-          "source_domain": "tw.stock.yahoo.com"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "AI紅利外溢傳產！石化、鋼鐵、營造迎新商機　專家揭布局方向",
-          "article_urls": [
-            "https://tw.stock.yahoo.com/news/ai%E7%B4%85%E5%88%A9%E5%A4%96%E6%BA%A2%E5%82%B3%E7%94%A2-%E7%9F%B3%E5%8C%96-%E9%8B%BC%E9%90%B5-%E7%87%9F%E9%80%A0%E8%BF%8E%E6%96%B0%E5%95%86%E6%A9%9F-%E5%B0%88%E5%AE%B6%E6%8F%AD%E5%B8%83%E5%B1%80%E6%96%B9%E5%90%91-150414615.html"
-          ],
-          "source_groups": [
-            "yahoo-finance"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "media_reports_only",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "後續產品實際應用、技術能力及官方更新",
       "interpretation_label": "觀察方向，非已證實結論或投資建議",
       "origin_priority": "media_index"
     },
@@ -4559,6 +5031,58 @@
       "independently_verified": false,
       "facts": [],
       "watchpoint": "實際採用情況、消費者反應及後續服務變化",
+      "interpretation_label": "觀察方向，非已證實結論或投資建議",
+      "origin_priority": "primary_source"
+    },
+    {
+      "id": "trend-acd6f6fd3dd8c2",
+      "aliases": [],
+      "title": "AI基礎設施建置擴大  115年第3季電腦及資訊服務業營業額年增近2成",
+      "primary_topic": "technology_ai",
+      "related_topics": [],
+      "importance_score": 2,
+      "importance_factors": {
+        "topical": 1,
+        "impact": 0,
+        "recency": 0,
+        "sources": 1
+      },
+      "status": "new",
+      "first_seen_at": "2026-11-29T16:00:00+00:00",
+      "updated_at": "2026-11-29T16:00:00+00:00",
+      "article_urls": [
+        "https://moda.gov.tw/ADI/news/latest-news/21690"
+      ],
+      "source_count": 1,
+      "articles": [
+        {
+          "title": "AI基礎設施建置擴大  115年第3季電腦及資訊服務業營業額年增近2成",
+          "url": "https://moda.gov.tw/ADI/news/latest-news/21690",
+          "source": "數位產業署",
+          "published_at": "2026-11-29T16:00:00+00:00",
+          "source_type": "official",
+          "content_access": "licensed_full_text",
+          "source_group": "adi",
+          "source_domain": "moda.gov.tw"
+        }
+      ],
+      "headline_groups": [
+        {
+          "headline": "AI基礎設施建置擴大  115年第3季電腦及資訊服務業營業額年增近2成",
+          "article_urls": [
+            "https://moda.gov.tw/ADI/news/latest-news/21690"
+          ],
+          "source_groups": [
+            "adi"
+          ],
+          "status": "similar_headline_only",
+          "independently_verified": false
+        }
+      ],
+      "evidence_status": "primary_source_available",
+      "independently_verified": false,
+      "facts": [],
+      "watchpoint": "後續產品實際應用、技術能力及官方更新",
       "interpretation_label": "觀察方向，非已證實結論或投資建議",
       "origin_priority": "primary_source"
     },
@@ -4927,58 +5451,6 @@
       "origin_priority": "primary_source"
     },
     {
-      "id": "trend-40564df58e22d2",
-      "aliases": [],
-      "title": "卓揆籲請立院支持115年度追加預算案 穩定國內能源供應及民生物價",
-      "primary_topic": "consumer_lifestyle",
-      "related_topics": [],
-      "importance_score": 2,
-      "importance_factors": {
-        "topical": 1,
-        "impact": 0,
-        "recency": 0,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-11-18T16:00:00+00:00",
-      "updated_at": "2026-11-18T16:00:00+00:00",
-      "article_urls": [
-        "https://www.ey.gov.tw/Page/9277F759E41CCD91/b846bc30-a95b-44e2-ac42-25652271cd3c"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "卓揆籲請立院支持115年度追加預算案 穩定國內能源供應及民生物價",
-          "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/b846bc30-a95b-44e2-ac42-25652271cd3c",
-          "source": "行政院",
-          "published_at": "2026-11-18T16:00:00+00:00",
-          "source_type": "official",
-          "content_access": "licensed_full_text",
-          "source_group": "ey",
-          "source_domain": "www.ey.gov.tw"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "卓揆籲請立院支持115年度追加預算案 穩定國內能源供應及民生物價",
-          "article_urls": [
-            "https://www.ey.gov.tw/Page/9277F759E41CCD91/b846bc30-a95b-44e2-ac42-25652271cd3c"
-          ],
-          "source_groups": [
-            "ey"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "primary_source_available",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "實際採用情況、消費者反應及後續服務變化",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "primary_source"
-    },
-    {
       "id": "trend-2b2cc839d83214",
       "aliases": [],
       "title": "參拜新北市八里開台天后宮 卓揆：積極推動新北交通路網建設與產業發展 全力帶動地方繁榮發展",
@@ -5027,58 +5499,6 @@
       "independently_verified": false,
       "facts": [],
       "watchpoint": "實際採用情況、消費者反應及後續服務變化",
-      "interpretation_label": "觀察方向，非已證實結論或投資建議",
-      "origin_priority": "primary_source"
-    },
-    {
-      "id": "trend-d8c333c82ce686",
-      "aliases": [],
-      "title": "卓揆：儘速完成《性別平等工作法》及《就業保險法》子法及配套措施 確保116年元旦勞工與軍公教同步上路",
-      "primary_topic": "global_finance",
-      "related_topics": [],
-      "importance_score": 1,
-      "importance_factors": {
-        "topical": 0,
-        "impact": 0,
-        "recency": 0,
-        "sources": 1
-      },
-      "status": "new",
-      "first_seen_at": "2026-11-18T16:00:00+00:00",
-      "updated_at": "2026-11-18T16:00:00+00:00",
-      "article_urls": [
-        "https://www.ey.gov.tw/Page/9277F759E41CCD91/719d0cf2-564f-4894-a0fd-31e12081cbe7"
-      ],
-      "source_count": 1,
-      "articles": [
-        {
-          "title": "卓揆：儘速完成《性別平等工作法》及《就業保險法》子法及配套措施 確保116年元旦勞工與軍公教同步上路",
-          "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/719d0cf2-564f-4894-a0fd-31e12081cbe7",
-          "source": "行政院",
-          "published_at": "2026-11-18T16:00:00+00:00",
-          "source_type": "official",
-          "content_access": "licensed_full_text",
-          "source_group": "ey",
-          "source_domain": "www.ey.gov.tw"
-        }
-      ],
-      "headline_groups": [
-        {
-          "headline": "卓揆：儘速完成《性別平等工作法》及《就業保險法》子法及配套措施 確保116年元旦勞工與軍公教同步上路",
-          "article_urls": [
-            "https://www.ey.gov.tw/Page/9277F759E41CCD91/719d0cf2-564f-4894-a0fd-31e12081cbe7"
-          ],
-          "source_groups": [
-            "ey"
-          ],
-          "status": "similar_headline_only",
-          "independently_verified": false
-        }
-      ],
-      "evidence_status": "primary_source_available",
-      "independently_verified": false,
-      "facts": [],
-      "watchpoint": "後續公布的官方指標與政策決議",
       "interpretation_label": "觀察方向，非已證實結論或投資建議",
       "origin_priority": "primary_source"
     }
