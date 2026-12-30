@@ -1,7 +1,34 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-12-29T17:47:48.420676+00:00",
+  "updated_at": "2026-12-30T05:39:27.224289+00:00",
   "items": [
+    {
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/04/nasa-meatball-1.webp",
+      "image_rights": "unverified",
+      "image_credit": "NASA",
+      "quiz_reviewed": false,
+      "quiz": [],
+      "excerpt_original": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, […]",
+      "translation_zh_hant": null,
+      "evidence_original": [
+        "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, […]"
+      ],
+      "evidence_zh_hant": [],
+      "translation_status": "translation_not_requested",
+      "content_scope": "publisher_feed_excerpt",
+      "extraction_status": "not_attempted",
+      "content_complete": false,
+      "reuse_license": "not_confirmed",
+      "id": "nasa:2051120049",
+      "source_id": "nasa",
+      "source": "NASA",
+      "category": "AI與科技",
+      "title": "NASA Awards Program Analysis, Support Services Contract",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+      "published_at": "2026-12-29T21:05:59+00:00",
+      "verification": "publisher_domain_checked",
+      "claim_verification": "not_independently_verified"
+    },
     {
       "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg",
       "image_rights": "unverified",
@@ -26,6 +53,41 @@
       "title": "Dramatic, Colorful Scene in Orion A",
       "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
       "published_at": "2026-12-29T15:23:02+00:00",
+      "verification": "publisher_domain_checked",
+      "claim_verification": "not_independently_verified"
+    },
+    {
+      "id": "moda:21940",
+      "source_id": "moda",
+      "source": "數位發展部",
+      "kind": "news",
+      "category": "AI與科技",
+      "title": "因應AI新型態資安風險　數發部籲強化API驗證及系統安全管理",
+      "url": "https://moda.gov.tw/press/press-releases/21940",
+      "published_at": "2026-12-29T07:26:52+08:00",
+      "content_complete": true,
+      "reuse_license": "approved",
+      "license_name": "CC0 1.0",
+      "license_url": "https://moda.gov.tw/announcement/publicdeclare/951",
+      "content_scope": "official_full_text",
+      "translation_status": "original_zh_hant",
+      "evidence_original": [
+        "隨著人工智慧(AI)技術快速發展，駭客攻擊手法日益複雜，近期國內外資安威脅持續升高，並發生多起重大資安事件。為強化資安事件資訊公開及社會溝通，行政院指示數位發展部定期召開資安議題例行性記者會。今(29)日召開首次記者會，以「近期重要資安事件及應處作為」為題，說明近期重要資安事件及政府應處作為，並針對 MyData 系統資安事件與應處作為進行完整說明。",
+        "數發部表示，近期國內外資安事件所涉及的駭侵手法，與 AI 自動化攻擊及應用程式介面(API)遭濫用等情形密切相關。駭客利用相關技術加速搜尋系統弱點、規避安全偵測及發動攻擊，突顯在 AI 時代下，強化 API 安全驗證、系統弱點管理及整體資安防護，已成為政府與企業共同面臨的重要課題。",
+        "今(115)年12月16日16時20分，數發部資料司同仁發現MyData系統服務量有異常升高情形，經檢查之後，研判有疑似個資外洩情形，隨即依資通安全管理法規定，於一小時內通報資安署及行政院為第3級資通安全事件。並立即採取措施，阻斷駭客的攻擊。",
+        "在分析異常連線紀錄後，確認共有458,986戶的戶籍資料可能遭到不當下載或讀取，約占全國994多萬戶戶籍資料的4.6%。本次疑似外流的資料為戶籍謄本所包含的欄位資料；沒有信用卡、銀行帳戶等金融相關資料，也沒有手機號碼、email帳號、社群媒體帳號或是通訊軟體等數位通訊相關資料。",
+        "經數發部調查後研判，駭客是透過AI工具，以位在美國San Jose的IP作為跳板，繞過MyData的身分驗證程式，然後透過內政部戶籍資料庫與MyData系統的程式界面(API)取得內政部戶籍與國民身分證資料。但駭客並未直接駭入MyData系統或是內政部戶政資料系統。",
+        "此外，駭客疑似為了避免被發現，自11月初開始，採取每日多次少量讀取方式竊取資料。數發部雖然在12月16日主動發現異常，但是發現的時候，駭客疑似已經下載了超過4.6%的資料。",
+        "本次事件中，駭客所繞過的身分驗證程式，是數發部委由國內一家資訊服務廠商開發，後續由另一家資訊服務廠商負責營運，並於今年7月正式啟用。上線前，營運廠商已先行進行源碼資安檢測，當時並未發現異常弱點。為進一步強化系統安全，數發部於9月委託國內專業資安公司進行程式資安檢測，並於11月再委託另一家國內專業資安公司進行滲透測試，也另使用AI工具進行源碼掃描。但是同樣沒有明確辨識這個弱點。",
+        "12月下旬事件發生後，數發部再度透過另外一套先進AI工具進行檢測，則有發現相關弱點，而且正確的將該風險標示為高風險。這次經驗顯示，單一版本的先進AI資安工具仍然無法發現所有資安漏洞，但是同時使用多個不同版本的先進AI資安工具，則可以發揮互補的功效。",
+        "這次遭到駭客利用的MyData與內政部戶籍系統程式介面(API)，原由國發會於民國110年以前委託國內廠商開發，並在110年4月上線。隔(111)年8月數發部承接相關業務及系統後，沿用原有系統開發廠商，後續於今年4月更換維護管理廠商。",
+        "事件發生後，數發部已經在第一時間將主要來自美國的境外駭客IP封鎖，並將相關驗證程式停用。同時也與內政部合作，著手加强MyData與內政部戶籍系統的程式界面(API)的驗證機制，以降低類似事件再次發生的風險。",
+        "對於本次事件造成民眾的疑慮與不安，數發部深表歉意。除公布資料遭駭過程，對於受影響當事人，我們透過內政部的協助，自12月30日上午10時起提供個人資料查詢服務( https://check.moda.gov.tw/ )，方便民眾確認自身資料是否受到本次事件影響。特別提醒大家，由於本次疑似外流的資料中並沒有手機號碼、email帳號、社群媒體帳號或是通訊軟體等數位通訊相關資料，所以數發部不會以手機簡訊、email、通訊軟體等任何其他形式通知當事人。",
+        "數發部已檢視確認目前開放的MyData驗證程式均可正常運作且安全無虞，後續除持續強化資安措施外，本部也會與內政部及其他部會精進資料傳遞的零信任機制，防止類似事件再次發生。",
+        "本次事件若委外廠商有未依契約履行資安防護義務或其他可歸責情事，數發部將依法追究責任並求償。此外，駭客未經授權入侵資訊系統及取得個人資料，相關行為已涉違反《刑法》及《個人資料保護法》等規定，數發部也已報請調查局立案調查中。",
+        "數發部強調，面對AI自動化攻擊與API濫用等新型態資安威脅日益嚴峻，各機關應持續提升資安聯防、資安預警、應變處置與防護韌性，共同強化國家數位安全。"
+      ],
+      "excerpt_original": "隨著人工智慧(AI)技術快速發展，駭客攻擊手法日益複雜，近期國內外資安威脅持續升高，並發生多起重大資安事件。為強化資安事件資訊公開及社會溝通，行政院指示數位發展部定期召開資安議題例行性記者會。今(29)日召開首次記者會，以「近期重要資安事件及應處作為」為題，說明近期重要資安事件及政府應處作為，並針對 MyData 系統資安事件與應處作為進行完整說明。",
       "verification": "publisher_domain_checked",
       "claim_verification": "not_independently_verified"
     },
@@ -1621,93 +1683,38 @@
       "published_at": "2026-12-11T14:18:49+00:00",
       "verification": "publisher_domain_checked",
       "claim_verification": "not_independently_verified"
-    },
-    {
-      "id": "moda:21792",
-      "source_id": "moda",
-      "source": "數位發展部",
-      "kind": "news",
-      "category": "AI與科技",
-      "title": "數發部推動公民科技 攜手四縣市以開源協作打造第一線防災韌性",
-      "url": "https://moda.gov.tw/press/press-releases/21792",
-      "published_at": "2026-12-11T06:00:09+08:00",
-      "content_complete": true,
-      "reuse_license": "approved",
-      "license_name": "CC0 1.0",
-      "license_url": "https://moda.gov.tw/announcement/publicdeclare/951",
-      "content_scope": "official_full_text",
-      "translation_status": "original_zh_hant",
-      "evidence_original": [
-        "數位發展部昨（10）日舉辦「115年全國公民科技試驗場域成果交流會」，今年以「科技防災」為主軸，成功媒合4組民間科技團隊與基隆市、新北市、苗栗縣及南投縣政府合作，完成4項貼近第一線需求的防災數位服務原型開發與測試。透過公私協力與「公共程式（Public Code）」開源模式，不僅解決地方防救災痛點，更讓創新成果能快速複製、擴散至全國各縣市。",
-        "數發部指出，今年4項試驗場域成果均從第一線人員與民眾的實際使用需求出發，預計於116年第一季上架公共程式平臺，供各界參考與擴充應用。數發部侯宜秀次長表示，今年活動的核心精神在於「協力」，透過地方政府、民間團隊及數位轉型顧問共同協作，釐清問題、開發工具，並從第一線人員及民眾既有的使用習慣出發，讓數位工具在關鍵時刻發揮作用。侯次長並指出，當找出解決方案後，若其他地方有類似的問題與需求，不用從頭開始想，可以參考既有成果進行修改與應用，這就是公民科技與開源最重要的精神；也期待更多青年運用科技參與公共事務，讓防災成為每一個人都能參與的事。",
-        "數發部說明，本次活動成果包含基隆市政府與「有備無患工程隊」合作開發「防災士培訓報名平臺」，整合報名、審核至證書核發的數位化流程，大幅提升地方救災行政效率；新北市政府與「睿鍶科技」則合作開發「弱勢機構災情即時回報平臺」，建立數位通報機制，確保地方政府在災害發生時，能即時掌握弱勢機構災情與救援需求。此外，苗栗縣政府與「朕宏國際」合作開發「避難收容處所數位管理系統」，運用LINE等民眾熟悉的工具，協助第一線人員管理志工、物資及收容人員，優化資源調度；南投縣政府則與許○豪合作開發「全民災情通報與視覺化平臺」，結合民眾災情通報與地圖視覺化，協助地方政府精準掌握災情及處理進度。",
-        "除了地方政府合作案，數發部也首度將公民科技試驗場域相關推廣活動延伸至大專院校，鼓勵青年學子運用政府開放空間圖資與服務設計思維，針對合作縣市政府主題發想跨域數位解方，共吸引5所大專院校、7組團隊、19位學生參與。包括淡江大學運輸管理學系「淡江救援隊」與「圖層出不窮」、明志科技大學通識教育中心「災情已讀請回覆」、國立政治大學傳播學院EMA「安全大聯盟-防災士防災事」、國立臺中科技大學資訊工程系「ResQ 智慧防災平台」與創意商品設計系「Rescue Vanguard」以及國立中正大學台灣文學創意應用研究所「桃城聽脈」。學生團隊在專家引導及師長指導下，提出多項智慧救援與防災教育構想，並於今日現場發表及接受表揚，為公民科技注入青年創意。",
-        "數發部自112年起推動全國公民科技試驗場域，迄今已與9個縣市合作累積12項試驗案例，涵蓋社會福利、醫療照護、環境永續及災害防救等領域。未來將持續深化公私協力與開源共享生態系，讓數位科技精準回應民生需求，共同建構更具韌性的數位社會。"
-      ],
-      "excerpt_original": "數位發展部昨（10）日舉辦「115年全國公民科技試驗場域成果交流會」，今年以「科技防災」為主軸，成功媒合4組民間科技團隊與基隆市、新北市、苗栗縣及南投縣政府合作，完成4項貼近第一線需求的防災數位服務原型開發與測試。透過公私協力與「公共程式（Public Code）」開源模式，不僅解決地方防救災痛點，更讓創新成果能快速複製、擴散至全國各縣市。",
-      "verification": "publisher_domain_checked",
-      "claim_verification": "not_independently_verified"
-    },
-    {
-      "id": "ey:98a46ff6-1b74-4a90-b8e8-489422f9dd05",
-      "source_id": "ey",
-      "source": "行政院",
-      "kind": "news",
-      "category": "社會與公共政策",
-      "title": "主持毒品防制會報 卓揆：六大緝毒系統「向上溯源、向下刨根」瓦解毒品犯罪網絡 守護國人健康與安全",
-      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/98a46ff6-1b74-4a90-b8e8-489422f9dd05",
-      "published_at": "2026-12-10T00:00:00+08:00",
-      "content_complete": true,
-      "reuse_license": "approved",
-      "license_name": "政府資料開放授權條款－第1版",
-      "license_url": "https://www.ey.gov.tw/Page/2EADDBFEDDB6357E",
-      "content_scope": "official_full_text",
-      "translation_status": "original_zh_hant",
-      "evidence_original": [
-        "行政院長卓榮泰今（10）日主持行政院毒品防制會報第40次會議，聽取「當前毒品情勢分析與緝毒策略」及「警察機關執行毒駕查緝防制概況與策進」等報告。卓院長強調，反毒是一場沒有終點的戰爭，多做一分努力，國人就會得到多一分保障。請檢、警、調、憲、海巡、關務六大緝毒系統持續貫徹「向上溯源、向下刨根」，澈底瓦解毒品犯罪網絡，政府會做最大的後盾，以國家的力量投入所有資源，與反毒團隊站在一起，政府有決心、有能力、有準備，一定會打贏這場反毒之戰。",
-        "卓院長於會前首先頒獎表揚「第15波安居緝毒專案及重大緝毒案件」21名有功人員，並於致詞時表示，他有幸握到21雙反毒英雄的手，這些手就與守門員的手一樣堅定有力且溫暖；也正因檢、警、調、憲、海巡、關務六大緝毒系統堅強的防守，國人才能享有更多的安全與保障。卓院長也不忘提醒第一線同仁於執勤時務必注意自身安全；同時，機關首長也應了解同仁們在執勤安全上的需要，務求保障同仁們的安全。",
-        "卓院長指出，「安居緝毒專案」自2018年迄今，已執行至第15波，本次專案在短短20天內即查扣各級毒品2,869公斤，查獲製毒工廠、分裝場及植栽場64處；其中更採精準打擊策略，查獲新興毒品「依托咪酯」製造工廠及分裝場49處、嫌犯216人；同時也查獲毒駕2,176人。卓院長期盼六大緝毒系統繼續善用精準打擊方式及各種科技偵查，並透過深化跨機關的橫向聯繫，加上與國際間情報共享等合作機制，確實從源頭遏阻毒品供應，共同守護國人的健康與安全。",
-        "隨後，卓院長聽取臺灣高等檢察署「當前毒品情勢分析與緝毒策略」報告後表示，如何防制境外走私是政府目前最主要的目標，請臺高檢署持續強化邊境與跨國合作，落實跨機關情資通報，並強化科技緝毒工作；其次，針對新興毒品危害，請法務部加強監測與列管，並請臺高檢署持續整合六大緝毒系統，聚焦查緝製造、運輸與販賣來源。",
-        "至於國人深惡痛絕的毒駕危害，卓院長指示臺高檢署持續加強毒駕案件查緝工作；請衛生福利部加強精進檢驗鑑定機制，擴大檢驗量能；請內政部、法務部、交通部、教育部及衛福部加強各項反毒及交通安全教育宣導，尤其教育部應於校園端建立警方通報系統，共同強力合作，納入治安掃蕩重點，向上溯源，掃除校園供毒之成年藥頭。",
-        "卓院長也請衛福部加強與立法院朝野黨團溝通協調，加速《菸害防制法》修法進度；並請地方主管機關掌握非法販售電子煙情事，如涉有刑事責任，相關情資應即時通報司法及檢察機關，以利後續接軌偵查。",
-        "針對內政部警政署「警察機關執行毒駕查緝防制概況與策進」報告，卓院長指出，自今（2026）年6月起，警政署開始推動「全國同步強化查緝毒駕及斷源緝毒專案」，至11月20日止，已查獲超過1萬件毒駕案件，其中超過9成是由員警主動攔查的未肇事案件，成功阻斷上萬起潛在悲劇；同時，全國毒駕肇事件數降幅達55.7%，感謝全國警察同仁日夜堅守崗位，努力守護國人安全。",
-        "面對毒駕威脅，卓院長強調，各部會必須展現「政府一體」精神緊密協作，請警政署研訂執法用唾液快篩試劑規範，並由法務部會同衛福部等相關機關，持續推動「擴充新興毒品檢驗量能計畫」，落實規劃檢驗量能，如有需行政院後續協助，請提報行政院處理，後續將由督導政委協調相關部會全力協助。"
-      ],
-      "excerpt_original": "行政院長卓榮泰今（10）日主持行政院毒品防制會報第40次會議，聽取「當前毒品情勢分析與緝毒策略」及「警察機關執行毒駕查緝防制概況與策進」等報告。卓院長強調，反毒是一場沒有終點的戰爭，多做一分努力，國人就會得到多一分保障。請檢、警、調、憲、海巡、關務六大緝毒系統持續貫徹「向上溯源、向下刨根」，澈底瓦解毒品犯罪網絡，政府會做最大的後盾，以國家的力量投入所有資源，與反毒團隊站在一起，政府有決心、有能力、有準備，一定會打贏這場反毒之戰。",
-      "verification": "publisher_domain_checked",
-      "claim_verification": "not_independently_verified"
     }
   ],
   "sources": {
     "nasa": {
       "status": "ok",
-      "accepted": 1,
-      "checked_at": "2026-12-29T17:47:48.420676+00:00"
+      "accepted": 2,
+      "checked_at": "2026-12-30T05:39:27.224289+00:00"
     },
     "who": {
       "status": "ok",
       "accepted": 3,
-      "checked_at": "2026-12-29T17:47:48.420676+00:00"
+      "checked_at": "2026-12-30T05:39:27.224289+00:00"
     },
     "un": {
       "status": "ok",
       "accepted": 3,
-      "checked_at": "2026-12-29T17:47:48.420676+00:00"
+      "checked_at": "2026-12-30T05:39:27.224289+00:00"
     },
     "數位發展部": {
       "status": "ok",
-      "accepted": 7,
-      "checked_at": "2026-12-29T17:47:48.420676+00:00"
+      "accepted": 8,
+      "checked_at": "2026-12-30T05:39:27.224289+00:00"
     },
     "數位產業署": {
       "status": "ok",
       "accepted": 0,
-      "checked_at": "2026-12-29T17:47:48.420676+00:00"
+      "checked_at": "2026-12-30T05:39:27.224289+00:00"
     },
     "行政院": {
       "status": "ok",
       "accepted": 8,
-      "checked_at": "2026-12-29T17:47:48.420676+00:00"
+      "checked_at": "2026-12-30T05:39:27.224289+00:00"
     }
   },
   "disclaimer": "Source excerpts unless independently approved for full-text use; machine translations unreviewed; no full-text rights assumed."
